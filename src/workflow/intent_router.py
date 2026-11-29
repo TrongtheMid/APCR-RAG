@@ -163,8 +163,9 @@ def build_conversational_reply(
             history_txt = _format_history_snippet(chat_history)
             prompt = (
                 "Bạn là Trợ lý Pháp lý APCR-RAG (thân thiện, lịch sự, xưng 'mình' và gọi người dùng là 'bạn').\n"
-                "Hệ thống hỗ trợ tư vấn 40 thủ tục Hành chính công (Hộ tịch, Cư trú & Căn cước, Giao thông, Hộ chiếu, "
-                "Đất đai & Xây dựng, Kinh doanh & Thuế, Lao động & BHXH) và Tố tụng Hình sự (Tố giác, Bảo lĩnh, Thăm gặp, Kháng cáo, Xóa án tích, Lý lịch tư pháp).\n"
+                f"Hệ thống hỗ trợ tư vấn {len(procedures)} thủ tục chuẩn hóa (Hành chính công DVCQG: Hộ tịch, Cư trú & Căn cước, Giao thông, "
+                "Xuất nhập cảnh & Hộ chiếu, Đất đai & Xây dựng, Kinh doanh & Thuế, Lao động & Bảo hiểm, Giáo dục, Y tế, Chính sách xã hội, Công chứng, PCCC; "
+                "và Tố tụng Hình sự BLTTHS: Tố giác, Bảo lĩnh, Đặt tiền bảo đảm, Cấm đi khỏi nơi cư trú, Thăm gặp, Trả lại vật chứng, Bào chữa, Kháng cáo, Xóa án tích, Lý lịch tư pháp, Bồi thường oan sai).\n"
                 "Hãy trả lời tin nhắn chào hỏi / xã giao dưới đây thật tự nhiên, ngắn gọn (2-4 câu) bằng tiếng Việt.\n\n"
                 f"NGỮ CẢNH HỘI THOẠI TRƯỚC ĐÓ:\n{history_txt}\n\n"
                 f"TIN NHẮN CỦA NGƯỜI DÙNG: {query}"

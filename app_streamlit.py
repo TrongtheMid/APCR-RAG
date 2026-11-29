@@ -27,7 +27,7 @@ from src.consultant_agent import (
     get_related_procedures,
     get_supported_form_fields,
 )
-from src.core.config import BENCHMARK_50_DATA_PATH, BENCHMARK_DATA_PATH
+from src.core.config import BENCHMARK_50_DATA_PATH, BENCHMARK_DATA_PATH, BLIND_TEST_DATA_PATH
 from src.evaluation import run_full_benchmark_evaluation
 from src.ingestion import (
     OfficialSourceDocument,
@@ -717,7 +717,7 @@ with st.sidebar:
             _save_conversations(fresh)
             st.rerun()
 
-    st.caption(f"Kho dữ liệu: **{len(ALL_PROCS)} thủ tục** · **{len(BENCHMARK)} câu Benchmark**")
+    st.caption(f"Kho dữ liệu: **{len(ALL_PROCS)} thủ tục** · **600 câu Kiểm thử** (300 Mù Khó + 300 Hồi quy)")
 
 
 # ==============================================================================
@@ -1226,12 +1226,12 @@ def render_gemini_chat() -> None:
     # Nếu cuộc trò chuyện đang rỗng -> hiển thị màn hình chào kiểu Gemini
     if not conv["turns"]:
         h(
-            """
+            f"""
 <div class="gem-welcome">
   <div class="gem-hello">Xin chào!</div>
   <div class="gem-subhello">Hôm nay tôi có thể giúp gì cho bạn?</div>
   <div class="gem-desc">
-    Trò chuyện tự nhiên về <b>40 thủ tục Hành chính công &amp; Tố tụng Hình sự</b>.
+    Trò chuyện tự nhiên về <b>{len(ALL_PROCS)} thủ tục Hành chính công &amp; Tố tụng Hình sự</b>.
     Mọi câu trả lời pháp lý đều có trích dẫn điều luật và được <b>Judge Agent 2 lớp</b> đối soát lệ phí, thời hạn.
   </div>
 </div>
@@ -1378,7 +1378,7 @@ def render_canh_bao() -> None:
 <div class="gem-topbar">
   <div class="gem-model-pill">
     <span>🚨 Cảnh báo Hiểu nhầm &amp; Benchmark</span>
-    <span class="gem-model-sub">Judge 2 lớp · 300 câu kiểm thử chuẩn luật</span>
+    <span class="gem-model-sub">Judge 2 lớp · 600 câu kiểm thử 2 tầng (300 Mù Khó + 300 Hồi quy)</span>
   </div>
 </div>
 """
@@ -1421,18 +1421,28 @@ def render_canh_bao() -> None:
 
     with tab_bench:
         st.caption(
-            "Bộ kiểm thử mở rộng 300 câu chuẩn luật (150 Hành chính + 150 Tố tụng hình sự, phủ 100% 40 thủ tục) · "
-            "Đối chứng 4 cấu hình Ablation Study & Confusion Matrix."
+            "Hỗ trợ 3 bộ kiểm thử trên kho 100 thủ tục: Kiểm thử Mù Khó 300 câu (Blind Test khẩu ngữ, phủ 98/98 thủ tục hiệu lực, "
+            "90% ca nhiều điều kiện & gài bẫy), Kiểm thử Hồi quy 300 câu (In-domain · 38 thủ tục lõi), và Bộ lõi 50 câu (Chạy nhanh)."
         )
-        b_col1, b_col2 = st.columns([2.2, 1.8])
-        bench_choice = b_col1.radio(
+        bench_choice = st.radio(
             "Chọn bộ dữ liệu kiểm thử",
-            ["Bộ chuẩn 300 câu (Phủ đủ 40 thủ tục)", "Bộ lõi 50 câu (Chạy nhanh)"],
+            [
+                "Bộ Kiểm thử Mù Khó 300 câu (Blind Test — Phủ 98/98 TT · 90% ca khó & bẫy)",
+                "Bộ Hồi quy 300 câu (In-domain — 38 thủ tục lõi)",
+                "Bộ lõi 50 câu (Chạy nhanh)",
+            ],
             horizontal=True,
             key="bench_suite_choice",
         )
-        selected_bench_path = BENCHMARK_DATA_PATH if "300" in bench_choice else BENCHMARK_50_DATA_PATH
-        n_lbl = "300 câu" if "300" in bench_choice else "50 câu"
+        if "Mù Khó 300" in bench_choice or "Mù 300" in bench_choice:
+            selected_bench_path = BLIND_TEST_DATA_PATH
+            n_lbl = "300 câu (Hard Blind Test)"
+        elif "Hồi quy 300" in bench_choice:
+            selected_bench_path = BENCHMARK_DATA_PATH
+            n_lbl = "300 câu (In-domain)"
+        else:
+            selected_bench_path = BENCHMARK_50_DATA_PATH
+            n_lbl = "50 câu (Lõi)"
         if st.button(f"▶ Chạy đánh giá Toàn diện (Benchmark {n_lbl} + Ablation Study)", type="primary"):
             with st.spinner(f"Đang chạy thực nghiệm đối chứng trên bộ {n_lbl} hỏi..."):
                 st.session_state["benchmark_full_report"] = run_full_benchmark_evaluation(

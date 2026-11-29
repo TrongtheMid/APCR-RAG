@@ -285,14 +285,18 @@ def run_ablation_study(
         if q["expected_ma_thu_tuc"] in ids:
             full_r3 += 1
         cit = (wf.get("irac_draft") or {}).get("citations") or {}
-        if cit.get("ma_thu_tuc") == q["expected_ma_thu_tuc"]:
+        matched_proc = cit.get("ma_thu_tuc") == q["expected_ma_thu_tuc"]
+        if matched_proc:
             full_p1 += 1
         if int(cit.get("muc_phi_vnd", -1)) == int(q["expected_muc_phi_vnd"]):
             full_fee += 1
         if int(cit.get("so_ngay_toi_da", -1)) == int(q["expected_so_ngay_toi_da"]):
             full_day += 1
         ver = wf.get("verification_result") or {}
-        full_claim_scores.append(float(ver.get("claim_coverage_score", 1.0)))
+        if matched_proc and ver:
+            full_claim_scores.append(float(ver.get("claim_coverage_score", 0.0)))
+        else:
+            full_claim_scores.append(0.0)
 
     full_faith = round(((full_fee + full_day) / (2 * total)) * 100, 2)
     avg_claim_cov = round((sum(full_claim_scores) / max(1, len(full_claim_scores))) * 100, 2)
@@ -381,7 +385,8 @@ def run_full_benchmark_evaluation(
         expected_id = q["expected_ma_thu_tuc"]
         retrieved_ids = [item["ma_thu_tuc"] for item in wf.get("retrieved_items", [])]
 
-        if cit.get("ma_thu_tuc") == expected_id:
+        matched_proc = cit.get("ma_thu_tuc") == expected_id
+        if matched_proc:
             ma_top1_hits += 1
         if expected_id in retrieved_ids:
             ma_top3_hits += 1
@@ -389,7 +394,10 @@ def run_full_benchmark_evaluation(
             ma_fee_matches += 1
         if int(cit.get("so_ngay_toi_da", -1)) == int(q["expected_so_ngay_toi_da"]):
             ma_days_matches += 1
-        ma_claim_coverages.append(float(ver.get("claim_coverage_score", 1.0)))
+        if matched_proc and ver:
+            ma_claim_coverages.append(float(ver.get("claim_coverage_score", 0.0)))
+        else:
+            ma_claim_coverages.append(0.0)
 
         primary_proc = wf.get("primary_procedure")
         if primary_proc:

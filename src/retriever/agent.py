@@ -7,6 +7,7 @@ thông qua thuật toán Reciprocal Rank Fusion (RRF) và phát hiện hết hi�
 from __future__ import annotations
 
 import json
+import math
 import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -230,7 +231,8 @@ class RetrieverAgent:
             else 1.0
         )
         has_legal_expansion = bool(routing_info.get("matched_expansions"))
-        norm_denom = raw_max if has_legal_expansion else max(raw_max, 14.0)
+        idf_scale_floor = 14.0 * (1.0 + 0.55 * math.log(max(1.0, len(self.raw_procedures) / 40.0)))
+        norm_denom = raw_max if has_legal_expansion else max(raw_max, idf_scale_floor)
         bm25_norm_scores = [float(min(1.0, s / norm_denom)) for s in bm25_raw_scores]
 
         # ── Vector Scoring ─────────────────────────────────────────────────────

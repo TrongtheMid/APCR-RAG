@@ -49,7 +49,7 @@ class TestConversationalChatbot(unittest.TestCase):
         advice = r_srv["irac_draft"]["direct_advice"]
         self.assertIn("Thủ tục hành chính", advice)
         self.assertIn("Tố tụng hình sự", advice)
-        self.assertIn("40 thủ tục", advice)
+        self.assertIn("100 thủ tục", advice)
 
     def test_followup_freeform_keeps_previous_procedure_context(self) -> None:
         history = [

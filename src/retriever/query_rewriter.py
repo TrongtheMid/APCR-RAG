@@ -1,6 +1,6 @@
 """
 NHÁNH NGUYỄN HỮU HẢI LONG — Module Query Rewriting & Domain Routing:
-- Chuyển đổi câu hỏi đời thường của người dân thành truy vấn pháp lý chuẩn (kèm mã thủ tục/điều luật) cho 40 thủ tục.
+- Chuyển đổi câu hỏi đời thường của người dân thành truy vấn pháp lý chuẩn (kèm mã thủ tục/điều luật) cho 100 thủ tục.
 - Tự động phân định câu hỏi thuộc nhóm 'Thủ tục hành chính' hay 'Tố tụng hình sự'.
 """
 
@@ -106,7 +106,6 @@ COLLOQUIAL_TO_LEGAL_MAP: List[Tuple[List[str], str, Optional[str]]] = [
             "quốc tịch nhật",
             "quốc tịch pháp",
             "người đức",
-            "người nước ngoài",
             "hợp pháp hóa lãnh sự",
             "điều 37 luật hộ tịch",
         ],
@@ -228,6 +227,97 @@ COLLOQUIAL_TO_LEGAL_MAP: List[Tuple[List[str], str, Optional[str]]] = [
         "Thủ tục quyết toán và hoàn thuế thu nhập cá nhân TNCN Luật Quản lý thuế TTHC-KD-03",
         "Thủ tục hành chính",
     ),
+    # === Mở rộng nhóm thủ tục DVCQG & BLTTHS mới (60 thủ tục -> tổng 100 thủ tục) ===
+    (
+        ["đăng ký lại khai sinh", "mất bản chính và sổ hộ tịch"],
+        "Thủ tục đăng ký lại khai sinh Nghị định 123/2015/NĐ-CP Điều 26 TTHC-HT-11 TTHC-HT-11",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["liên thông khai tử", "khai tử xóa thường trú", "liên thông điện tử: đăng ký khai tử"],
+        "Thủ tục liên thông điện tử đăng ký khai tử xóa thường trú mai táng phí tử tuất Nghị định 63/2024 TTHC-HT-15 TTHC-HT-15",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["xóa đăng ký thường trú", "xóa thường trú"],
+        "Thủ tục xóa đăng ký thường trú Điều 24 Luật Cư trú 2020 TTHC-CT-06 TTHC-CT-06",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["cấp thẻ căn cước lần đầu", "căn cước lần đầu"],
+        "Thủ tục cấp thẻ Căn cước lần đầu Điều 19 Điều 23 Luật Căn cước 2023 TTHC-CC-02 TTHC-CC-02",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["thu hồi chứng nhận đăng ký xe", "thu hồi đăng ký xe", "thu hồi biển số xe"],
+        "Thủ tục thu hồi Chứng nhận đăng ký xe biển số xe Thông tư 24/2023/TT-BCA TTHC-GT-04 TTHC-GT-04",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["đổi giấy phép lái xe nước ngoài", "gplx nước ngoài"],
+        "Thủ tục đổi Giấy phép lái xe nước ngoài sang Giấy phép lái xe Việt Nam TTHC-GT-05 TTHC-GT-05",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["giấy phép lái xe quốc tế", "bằng lái xe quốc tế", "idp"],
+        "Thủ tục cấp Giấy phép lái xe quốc tế IDP Thông tư 29/2015/TT-BGTVT TTHC-GT-06 TTHC-GT-06",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["cấp lại hộ chiếu", "hộ chiếu bị mất hư hỏng"],
+        "Thủ tục cấp lại hộ chiếu phổ thông do bị mất hư hỏng Thông tư 25/2021/TT-BTC TTHC-HC-02 TTHC-HC-02",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["trình báo mất hộ chiếu", "báo mất hộ chiếu", "hủy giá trị hộ chiếu"],
+        "Thủ tục trình báo mất hộ chiếu phổ thông trực tuyến Điều 28 Luật XNC TTHC-HC-03 TTHC-HC-03",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["thị thực điện tử", "e-visa", "evisa"],
+        "Thủ tục cấp Thị thực điện tử e-Visa cho người nước ngoài Luật 23/2023/QH15 TTHC-HC-04 TTHC-HC-04",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["thẻ tạm trú cho người nước ngoài", "cấp thẻ tạm trú"],
+        "Thủ tục cấp Thẻ tạm trú cho người nước ngoài Điều 37 Luật XNC TTHC-HC-05 TTHC-HC-05",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["gia hạn giấy phép lao động", "gia hạn hoặc cấp lại giấy phép lao động"],
+        "Thủ tục gia hạn hoặc cấp lại Giấy phép lao động cho người nước ngoài TTHC-LD-03 TTHC-LD-03",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["thay đổi nội dung đăng ký doanh nghiệp", "thay đổi đăng ký doanh nghiệp"],
+        "Thủ tục đăng ký thay đổi nội dung đăng ký doanh nghiệp Điều 30 Luật Doanh nghiệp TTHC-KD-04 TTHC-KD-04",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["tạm ngừng kinh doanh"],
+        "Thủ tục thông báo tạm ngừng kinh doanh Điều 206 Luật Doanh nghiệp TTHC-KD-05 TTHC-KD-05",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["giải thể doanh nghiệp", "chấm dứt hoạt động hộ kinh doanh"],
+        "Thủ tục giải thể doanh nghiệp chấm dứt hoạt động hộ kinh doanh Điều 207 Luật Doanh nghiệp TTHC-KD-06 TTHC-KD-06",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["mã số thuế cá nhân", "người phụ thuộc", "giảm trừ gia cảnh"],
+        "Thủ tục đăng ký mã số thuế cá nhân và đăng ký người phụ thuộc giảm trừ gia cảnh TTHC-KD-07 TTHC-KD-07",
+        "Thủ tục hành chính",
+    ),
+    (
+        ["đăng ký bào chữa", "thông báo người bào chữa", "điều 78 bltths"],
+        "Thủ tục đăng ký bào chữa cho người bị buộc tội Điều 78 BLTTHS 2015 TTHS-BC-078 TTHS-BC-078",
+        "Tố tụng hình sự",
+    ),
+    (
+        ["tạm đình chỉ chấp hành án", "tạm đình chỉ thi hành án phạt tù", "điều 68 blhs"],
+        "Thủ tục xin tạm đình chỉ chấp hành án phạt tù Điều 68 BLHS 2015 TTHS-TT-068 TTHS-TT-068",
+        "Tố tụng hình sự",
+    ),
 ]
 
 
@@ -285,6 +375,31 @@ def rewrite_query_and_route(
             if ("giấy phép lao động" in q_lower or "11/pli" in q_lower) and "TTHS-LLTP-045" in legal_expansion:
                 continue
             if ("tạm vắng" in q_lower or "ct03" in q_lower) and "TTHS-BL-121" in legal_expansion:
+                continue
+            # Khử lấn át giữa thủ tục cha và thủ tục con DVCQG/BLTTHS mới khi câu hỏi nêu đích danh thủ tục con
+            if "đăng ký lại khai sinh" in q_lower and "TTHC-HT-01" in legal_expansion:
+                continue
+            if ("liên thông" in q_lower and "khai tử" in q_lower) and ("TTHC-HT-04" in legal_expansion or "TTHC-HT-06" in legal_expansion or "TTHC-CT-01" in legal_expansion):
+                continue
+            if "xóa đăng ký thường trú" in q_lower and "TTHC-CT-01" in legal_expansion:
+                continue
+            if "căn cước lần đầu" in q_lower and "TTHC-CC-01" in legal_expansion:
+                continue
+            if "thu hồi" in q_lower and ("đăng ký xe" in q_lower or "biển số" in q_lower) and "TTHC-GT-02" in legal_expansion:
+                continue
+            if ("nước ngoài" in q_lower or "quốc tế" in q_lower or "idp" in q_lower) and "giấy phép lái xe" in q_lower and "TTHC-GT-01" in legal_expansion:
+                continue
+            if ("cấp lại hộ chiếu" in q_lower or "trình báo mất hộ chiếu" in q_lower or "báo mất hộ chiếu" in q_lower) and "TTHC-HC-01" in legal_expansion:
+                continue
+            if ("gia hạn" in q_lower and "giấy phép lao động" in q_lower) and "TTHC-LD-02" in legal_expansion:
+                continue
+            if ("thay đổi nội dung đăng ký doanh nghiệp" in q_lower or "tạm ngừng kinh doanh" in q_lower or "giải thể doanh nghiệp" in q_lower) and ("TTHC-KD-01" in legal_expansion or "TTHC-KD-02" in legal_expansion):
+                continue
+            if ("mã số thuế cá nhân" in q_lower or "người phụ thuộc" in q_lower) and "TTHC-KD-03" in legal_expansion:
+                continue
+            if "đăng ký bào chữa" in q_lower and "TTHS-TGPL-007" in legal_expansion:
+                continue
+            if "tạm đình chỉ" in q_lower and "TTHS-THA-067" in legal_expansion:
                 continue
 
             expansions.append(legal_expansion)

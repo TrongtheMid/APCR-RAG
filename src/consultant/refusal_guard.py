@@ -113,7 +113,7 @@ def check_deterministic_refusal(
             is_refusal=True,
             refusal_reason=(
                 f"Điểm tương đồng truy xuất ({best_score:.2f}) dưới ngưỡng an toàn "
-                f"hoặc chủ đề câu hỏi chưa có trong kho 40 thủ tục Hành chính & Tố tụng Hình sự."
+                f"hoặc chủ đề câu hỏi chưa có trong kho 100 thủ tục Hành chính công & Tố tụng Hình sự."
             ),
             direct_advice=REFUSAL_TEMPLATE_MESSAGE,
             issue="Câu hỏi chưa đủ căn cứ pháp lý xác thực trong hệ thống.",
