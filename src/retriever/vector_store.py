@@ -3,14 +3,15 @@ NHÁNH NGUYỄN HỮU HẢI LONG — Module Vector Store (ChromaDB & Embeddings)
 - Cung cấp hàm nhúng LightweightLegalEmbeddingFunction (384 chiều) tốc độ cao.
 - Hỗ trợ chuyển sang SentenceTransformer (BAAI/bge-m3) khi USE_LIGHTWEIGHT_EMBEDDING=false.
 - Khởi tạo và truy vấn ChromaDB PersistentClient (bền vững qua các lần khởi động).
-  Fallback sang EphemeralClient nếu chưa cài chromadb hoặc không có quyền ghi.
+  Tách tên collection theo chế độ embedding để tránh lỗi lệch số chiều (384 vs 1024).
 """
 
 from __future__ import annotations
 
 import hashlib
+import logging
 import math
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Tuple
 
 from src.core.config import (
     CHROMA_COLLECTION_NAME,
@@ -20,8 +21,21 @@ from src.core.config import (
 )
 from src.retriever.tokenizer import tokenize_vietnamese
 
+logger = logging.getLogger(__name__)
 
-class LightweightLegalEmbeddingFunction:
+try:
+    from chromadb.api.types import EmbeddingFunction  # type: ignore
+except ImportError:
+    class EmbeddingFunction:  # type: ignore
+        def embed_query(self, input: Any) -> Any:
+            return self(input)
+
+        @staticmethod
+        def name() -> str:
+            return "embedding_function"
+
+
+class LightweightLegalEmbeddingFunction(EmbeddingFunction):
     """
     Hàm nhúng Vector nội bộ tốc độ cao (Hashing + Subword N-gram 384 chiều) tương thích ChromaDB.
     Được sử dụng mặc định khi USE_LIGHTWEIGHT_EMBEDDING=true hoặc chưa tải mô hình BAAI/bge-m3.
@@ -29,6 +43,12 @@ class LightweightLegalEmbeddingFunction:
 
     def __init__(self, dim: int = 384) -> None:
         self.dim = dim
+
+    def name(self) -> str:
+        return "lightweight_legal_384"
+
+    def embed_query(self, input: List[str]) -> List[List[float]]:
+        return self(input)
 
     def __call__(self, input: List[str]) -> List[List[float]]:
         embeddings: List[List[float]] = []
@@ -46,34 +66,44 @@ class LightweightLegalEmbeddingFunction:
         return embeddings
 
 
-def _get_embedding_function() -> Any:
-    """Lấy hàm nhúng phù hợp theo cấu hình (BGE-M3 → SentenceTransformer → Lightweight)."""
+def _get_embedding_function() -> Tuple[Any, str]:
+    """
+    Lấy hàm nhúng phù hợp theo cấu hình (BGE-M3 → SentenceTransformer → Lightweight).
+    Trả về (embedding_fn, collection_suffix) để tránh xung đột số chiều trong PersistentClient.
+    """
     if not USE_LIGHTWEIGHT_EMBEDDING:
-        # Thử SentenceTransformer trực tiếp (BAAI/bge-m3 hoặc vietnamese-bi-encoder)
         try:
             from sentence_transformers import SentenceTransformer  # type: ignore
 
             _model = SentenceTransformer(EMBEDDING_MODEL_NAME)
 
-            class _STEmbFn:
+            class _STEmbFn(EmbeddingFunction):
+                def __init__(self) -> None:
+                    pass
+
+                def name(self) -> str:
+                    return "sentence_transformer"
+
+                def embed_query(self, input: List[str]) -> List[List[float]]:
+                    return self(input)
+
                 def __call__(self, input: List[str]) -> List[List[float]]:
                     return _model.encode(input, normalize_embeddings=True).tolist()  # type: ignore
 
-            return _STEmbFn()
-        except Exception:
-            pass
+            return _STEmbFn(), "dense"
+        except Exception as exc:
+            logger.warning("Không tải được SentenceTransformer (%s), thử wrapper ChromaDB.", exc)
 
-        # Fallback sang ChromaDB utility wrapper
         try:
             from chromadb.utils.embedding_functions import (  # type: ignore
                 SentenceTransformerEmbeddingFunction,
             )
 
-            return SentenceTransformerEmbeddingFunction(model_name=EMBEDDING_MODEL_NAME)
-        except Exception:
-            pass
+            return SentenceTransformerEmbeddingFunction(model_name=EMBEDDING_MODEL_NAME), "dense"
+        except Exception as exc:
+            logger.warning("Fallback sang LightweightLegalEmbeddingFunction (384d): %s", exc)
 
-    return LightweightLegalEmbeddingFunction(dim=384)
+    return LightweightLegalEmbeddingFunction(dim=384), "light384"
 
 
 def init_chroma_collection(
@@ -87,16 +117,17 @@ def init_chroma_collection(
     try:
         import chromadb
 
-        embedding_fn = _get_embedding_function()
+        embedding_fn, suffix = _get_embedding_function()
+        collection_name = f"{CHROMA_COLLECTION_NAME}_{suffix}"
 
-        # Ưu tiên PersistentClient (lưu disk) → fallback EphemeralClient (RAM)
         try:
             client = chromadb.PersistentClient(path=CHROMA_PERSIST_DIR)
-        except Exception:
+        except Exception as exc:
+            logger.warning("Không mở được PersistentClient tại %s (%s), dùng EphemeralClient.", CHROMA_PERSIST_DIR, exc)
             client = chromadb.EphemeralClient()
 
         collection = client.get_or_create_collection(
-            name=CHROMA_COLLECTION_NAME,
+            name=collection_name,
             embedding_function=embedding_fn,
             metadata={"hnsw:space": "cosine"},
         )
@@ -121,7 +152,8 @@ def init_chroma_collection(
 
         collection.upsert(ids=ids, documents=corpus_texts, metadatas=metadatas)
         return collection
-    except Exception:
+    except Exception as exc:
+        logger.warning("Không khởi tạo được ChromaDB (%s); sử dụng BM25 thuần.", exc)
         return None
 
 
@@ -140,6 +172,6 @@ def query_chroma_scores(
         distances_list = chroma_res.get("distances", [[]])[0]
         for doc_id, dist in zip(ids_list, distances_list):
             vector_scores_map[doc_id] = max(0.0, 1.0 - float(dist))
-    except Exception:
-        pass
+    except Exception as exc:
+        logger.warning("Lỗi truy vấn ChromaDB (%s).", exc)
     return vector_scores_map

@@ -7,3 +7,5 @@ data/chroma_db/
 data/backups/
 data/.cache_pdfs/
 data/staging_procedures.json
+~$*.docx
+.DS_Store
