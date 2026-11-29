@@ -55,6 +55,14 @@
         "ngay_hieu_luc": "2018-01-01",
         "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
         "van_ban_thay_the": null
+      },
+      {
+        "law_id": "luat02-2021-bltths",
+        "so_hieu_van_ban": "Luật số 02/2021/QH15 sửa đổi, bổ sung một số điều của Bộ luật Tố tụng hình sự 2015",
+        "dieu_khoan_diem": "Điều 1 (Bổ sung căn cứ tạm đình chỉ giải quyết vụ án vì lý do bất khả kháng và thẩm quyền kiểm tra xác minh)",
+        "ngay_hieu_luc": "2021-12-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
       }
     ]
   },
@@ -853,14 +861,14 @@
       "phan_nhom": "Thủ tục hành chính",
       "linh_vuc": "Hộ tịch",
       "cap_tham_quyen": [
-        "UBND cấp huyện"
+        "UBND cấp xã"
       ],
       "giai_doan_to_tung": []
     },
     "trinh_tu_thuc_hien": [
-      "Bước 1: Hai bên nam, nữ nộp hồ sơ tại Bộ phận Một cửa của UBND cấp huyện nơi cư trú của công dân Việt Nam.",
-      "Bước 2: Phòng Tư pháp cấp huyện tổ chức thẩm tra, xác minh hồ sơ đăng ký kết hôn và báo cáo Chủ tịch UBND cấp huyện quyết định.",
-      "Bước 3: Hai bên nam, nữ trực tiếp có mặt tại trụ sở UBND cấp huyện để ký vào Sổ hộ tịch và nhận Giấy chứng nhận kết hôn."
+      "Bước 1: Hai bên nam, nữ nộp hồ sơ tại Bộ phận Một cửa của UBND cấp xã nơi cư trú của công dân Việt Nam.",
+      "Bước 2: Phòng Tư pháp cấp huyện tổ chức thẩm tra, xác minh hồ sơ đăng ký kết hôn và báo cáo Chủ tịch UBND cấp xã quyết định.",
+      "Bước 3: Hai bên nam, nữ trực tiếp có mặt tại trụ sở UBND cấp xã để ký vào Sổ hộ tịch và nhận Giấy chứng nhận kết hôn."
     ],
     "thanh_phan_ho_so": {
       "giay_to_bat_buoc": [
@@ -882,7 +890,7 @@
     "thoi_han_giai_quyet": {
       "so_ngay_toi_da": 15,
       "don_vi_tinh": "ngày làm việc (kể từ ngày Phòng Tư pháp nhận đủ hồ sơ hợp lệ)",
-      "chi_tiet": "Phòng Tư pháp thẩm tra hồ sơ trong 10 ngày làm việc; Chủ tịch UBND cấp huyện ký Giấy chứng nhận kết hôn và Phòng Tư pháp tổ chức trao trong 03 - 05 ngày làm việc."
+      "chi_tiet": "Phòng Tư pháp thẩm tra hồ sơ trong 10 ngày làm việc; Chủ tịch UBND cấp xã ký Giấy chứng nhận kết hôn và Phòng Tư pháp tổ chức trao trong 03 - 05 ngày làm việc."
     },
     "le_phi": {
       "muc_phi_vnd": 1000000,
@@ -1016,14 +1024,14 @@
       "phan_nhom": "Thủ tục hành chính",
       "linh_vuc": "Cư trú & Căn cước",
       "cap_tham_quyen": [
-        "Cơ quan quản lý căn cước Công an cấp huyện",
+        "Cơ quan quản lý căn cước Công an cấp xã",
         "Cơ quan quản lý căn cước Công an cấp tỉnh",
         "Cơ quan quản lý căn cước Bộ Công an"
       ],
       "giai_doan_to_tung": []
     },
     "trinh_tu_thuc_hien": [
-      "Bước 1: Công dân đăng ký thời gian, địa điểm làm thủ tục trên ứng dụng VNeID / Cổng dịch vụ công hoặc trực tiếp đến Cơ quan quản lý căn cước Công an cấp huyện/tỉnh.",
+      "Bước 1: Công dân đăng ký thời gian, địa điểm làm thủ tục trên ứng dụng VNeID / Cổng dịch vụ công hoặc trực tiếp đến Cơ quan quản lý căn cước Công an cấp xã/tỉnh.",
       "Bước 2: Cán bộ thu nhận thông tin kiểm tra thông tin công dân trong Cơ sở dữ liệu quốc gia về dân cư, thu nhận ảnh khuôn mặt, vân tay, mống mắt và in Phiếu thu nhận thông tin căn cước để công dân kiểm tra, ký tên.",
       "Bước 3: Thu lại thẻ CCCD/Căn cước cũ (đối với trường hợp cấp đổi) và trả thẻ Căn cước mới tại cơ quan quản lý căn cước hoặc qua dịch vụ bưu chính."
     ],
@@ -1067,7 +1075,6 @@
       "phan_nhom": "Thủ tục hành chính",
       "linh_vuc": "Cư trú & Căn cước",
       "cap_tham_quyen": [
-        "Công an cấp huyện",
         "Công an cấp xã"
       ],
       "giai_doan_to_tung": []
@@ -1112,7 +1119,7 @@
       "phan_nhom": "Thủ tục hành chính",
       "linh_vuc": "Cư trú & Căn cước",
       "cap_tham_quyen": [
-        "Công an cấp huyện",
+        "Công an cấp xã",
         "Công an cấp tỉnh"
       ],
       "giai_doan_to_tung": []
@@ -1317,6 +1324,14 @@
         "ngay_hieu_luc": "2016-01-01",
         "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
         "van_ban_thay_the": null
+      },
+      {
+        "law_id": "lbhxh2024-d70",
+        "so_hieu_van_ban": "Luật Bảo hiểm xã hội số 41/2024/QH15",
+        "dieu_khoan_diem": "Điều 70, Điều 102 (Quy định bảo lưu thời gian đóng và điều kiện giải quyết hưởng BHXH một lần từ ngày 01/07/2025)",
+        "ngay_hieu_luc": "2025-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
       }
     ]
   },
@@ -1371,6 +1386,22 @@
         "ngay_hieu_luc": "2024-06-01",
         "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
         "van_ban_thay_the": null
+      },
+      {
+        "law_id": "lttatgtdb2024",
+        "so_hieu_van_ban": "Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15",
+        "dieu_khoan_diem": "Điều 57, Điều 58, Điều 62 (Quy định phân hạng giấy phép lái xe mới, điểm giấy phép lái xe và tích hợp trên VNeID)",
+        "ngay_hieu_luc": "2025-01-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
+      },
+      {
+        "law_id": "tt28-2024-tt-bca",
+        "so_hieu_van_ban": "Thông tư số 28/2024/TT-BCA sửa đổi, bổ sung Thông tư 24/2023/TT-BCA và Thông tư 32/2023/TT-BCA",
+        "dieu_khoan_diem": "Điều 1 (Quy định kiểm tra, kiểm soát và xác thực thông tin giấy phép lái xe tích hợp trên ứng dụng VNeID)",
+        "ngay_hieu_luc": "2024-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
       }
     ]
   },
@@ -1382,7 +1413,7 @@
       "linh_vuc": "Giao thông & Phương tiện",
       "cap_tham_quyen": [
         "Công an cấp xã (được phân cấp đăng ký xe mô tô)",
-        "Công an cấp huyện",
+        "Công an cấp xã",
         "Phòng Cảnh sát giao thông Công an cấp tỉnh"
       ],
       "giai_doan_to_tung": []
@@ -1424,6 +1455,14 @@
         "so_hieu_van_ban": "Thông tư số 24/2023/TT-BCA của Bộ Công an",
         "dieu_khoan_diem": "Điều 3, Điều 7, Điều 8 (Quy định về cấp, thu hồi đăng ký, biển số xe cơ giới theo mã định danh)",
         "ngay_hieu_luc": "2023-08-15",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
+      },
+      {
+        "law_id": "tt28-2024-bca-xe",
+        "so_hieu_van_ban": "Thông tư số 28/2024/TT-BCA sửa đổi, bổ sung Thông tư số 24/2023/TT-BCA về đăng ký, cấp biển số xe",
+        "dieu_khoan_diem": "Điều 2 (Đăng ký xe lần đầu bằng dịch vụ công trực tuyến toàn trình đối với xe sản xuất, lắp ráp trong nước)",
+        "ngay_hieu_luc": "2024-08-01",
         "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
         "van_ban_thay_the": null
       }
@@ -1544,7 +1583,7 @@
       "phan_nhom": "Thủ tục hành chính",
       "linh_vuc": "Đất đai & Xây dựng",
       "cap_tham_quyen": [
-        "UBND cấp huyện",
+        "UBND cấp xã",
         "Chi nhánh Văn phòng đăng ký đất đai",
         "UBND cấp xã (xác nhận hiện trạng và nguồn gốc đất)"
       ],
@@ -1553,7 +1592,7 @@
     "trinh_tu_thuc_hien": [
       "Bước 1: Người sử dụng đất nộp hồ sơ tại Bộ phận Một cửa cấp huyện hoặc UBND cấp xã nơi có đất.",
       "Bước 2: UBND cấp xã kiểm tra hiện trạng, xác nhận nguồn gốc, thời điểm sử dụng đất, tình trạng không tranh chấp và niêm yết công khai trong 15 ngày.",
-      "Bước 3: Văn phòng đăng ký đất đai kiểm tra trích đo địa chính, chuyển thông tin nghĩa vụ tài chính sang cơ quan thuế và trình UBND cấp huyện ký cấp Giấy chứng nhận."
+      "Bước 3: Văn phòng đăng ký đất đai kiểm tra trích đo địa chính, chuyển thông tin nghĩa vụ tài chính sang cơ quan thuế và trình UBND cấp xã ký cấp Giấy chứng nhận."
     ],
     "thanh_phan_ho_so": {
       "giay_to_bat_buoc": [
@@ -1599,14 +1638,14 @@
       "phan_nhom": "Thủ tục hành chính",
       "linh_vuc": "Đất đai & Xây dựng",
       "cap_tham_quyen": [
-        "UBND cấp huyện"
+        "UBND cấp xã"
       ],
       "giai_doan_to_tung": []
     },
     "trinh_tu_thuc_hien": [
-      "Bước 1: Chủ đầu tư nộp 02 bộ hồ sơ đề nghị cấp giấy phép xây dựng nhà ở riêng lẻ tại Bộ phận Một cửa UBND cấp huyện hoặc trực tuyến.",
+      "Bước 1: Chủ đầu tư nộp 02 bộ hồ sơ đề nghị cấp giấy phép xây dựng nhà ở riêng lẻ tại Bộ phận Một cửa UBND cấp xã hoặc trực tuyến.",
       "Bước 2: Phòng Quản lý đô thị / Phòng Kinh tế và Hạ tầng thẩm định hồ sơ, kiểm tra thực địa và đối chiếu quy hoạch xây dựng trong 07 ngày làm việc.",
-      "Bước 3: UBND cấp huyện cấp Giấy phép xây dựng nhà ở riêng lẻ và đóng dấu xác nhận bản vẽ thiết kế trong 15 ngày làm việc."
+      "Bước 3: UBND cấp xã cấp Giấy phép xây dựng nhà ở riêng lẻ và đóng dấu xác nhận bản vẽ thiết kế trong 15 ngày làm việc."
     ],
     "thanh_phan_ho_so": {
       "giay_to_bat_buoc": [
@@ -1652,12 +1691,12 @@
       "phan_nhom": "Thủ tục hành chính",
       "linh_vuc": "Kinh doanh & Thuế",
       "cap_tham_quyen": [
-        "Cơ quan đăng ký kinh doanh cấp huyện (Phòng Tài chính - Kế hoạch thuộc UBND cấp huyện)"
+        "Cơ quan đăng ký kinh doanh cấp xã (UBND cấp xã) (Phòng Tài chính - Kế hoạch thuộc UBND cấp xã)"
       ],
       "giai_doan_to_tung": []
     },
     "trinh_tu_thuc_hien": [
-      "Bước 1: Cá nhân hoặc người đại diện hộ gia đình nộp hồ sơ đăng ký hộ kinh doanh trực tuyến trên Cổng dịch vụ công hoặc tại Bộ phận Một cửa UBND cấp huyện nơi đặt trụ sở.",
+      "Bước 1: Nộp hồ sơ trực tuyến toàn trình qua Cổng Dịch vụ công Quốc gia theo Nghị định số 168/2025/NĐ-CP và Quyết định số 36/2025/QĐ-TTg bằng tài khoản VNeID mức độ 2, hoặc nộp trực tiếp tại Bộ phận Một cửa UBND cấp xã.",
       "Bước 2: Phòng Tài chính - Kế hoạch kiểm tra điều kiện tên hộ kinh doanh, ngành nghề và trao Giấy biên nhận.",
       "Bước 3: Cấp Giấy chứng nhận đăng ký hộ kinh doanh và mã số thuế hộ kinh doanh liên thông trong 03 ngày làm việc."
     ],
@@ -1665,7 +1704,7 @@
       "giay_to_bat_buoc": [
         {
           "form_id": "GDN-HKD-01",
-          "ten_giay_to": "Giấy đề nghị đăng ký hộ kinh doanh (Phụ lục III-1 Thông tư 02/2023/TT-BKHĐT)"
+          "ten_giay_to": "Giấy đề nghị đăng ký hộ kinh doanh (Mẫu biểu ban hành kèm theo Thông tư số 68/2025/TT-BTC)"
         },
         {
           "form_id": "BB-HGĐ-02",
@@ -1681,7 +1720,7 @@
     "thoi_han_giai_quyet": {
       "so_ngay_toi_da": 3,
       "don_vi_tinh": "ngày làm việc (kể từ ngày nhận đủ hồ sơ hợp lệ)",
-      "chi_tiet": "Cơ quan đăng ký kinh doanh cấp huyện cấp Giấy chứng nhận đăng ký hộ kinh doanh trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ; nếu từ chối phải thông báo bằng văn bản trong 03 ngày làm việc."
+      "chi_tiet": "Cơ quan đăng ký kinh doanh cấp xã cấp Giấy chứng nhận đăng ký hộ kinh doanh trong thời hạn 03 ngày làm việc kể từ ngày nhận hồ sơ; nếu từ chối phải thông báo bằng văn bản trong 03 ngày làm việc."
     },
     "le_phi": {
       "muc_phi_vnd": 100000,
@@ -1689,12 +1728,52 @@
     },
     "can_cu_phap_ly": [
       {
-        "law_id": "nd01-2021-d87",
-        "so_hieu_van_ban": "Nghị định số 01/2021/NĐ-CP về đăng ký doanh nghiệp và Thông tư số 02/2023/TT-BKHĐT",
-        "dieu_khoan_diem": "Điều 79, Điều 80, Điều 87 Nghị định 01/2021/NĐ-CP (Hồ sơ và thời hạn 03 ngày làm việc đăng ký hộ kinh doanh)",
-        "ngay_hieu_luc": "2023-07-01",
+        "law_id": "nd168-2025-hkd",
+        "so_hieu_van_ban": "Nghị định số 168/2025/NĐ-CP về đăng ký hộ kinh doanh và liên thông đăng ký kinh doanh - đăng ký thuế qua môi trường điện tử",
+        "dieu_khoan_diem": "Điều 80, Điều 85, Điều 88 (Liên thông thủ tục đăng ký kinh doanh và đăng ký thuế cho hộ kinh doanh)",
+        "ngay_hieu_luc": "2025-07-01",
         "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
         "van_ban_thay_the": null
+      },
+      {
+        "law_id": "qd36-2025-ttg",
+        "so_hieu_van_ban": "Quyết định số 36/2025/QĐ-TTg của Thủ tướng Chính phủ về thực hiện thủ tục hành chính liên thông toàn trình đối với hộ kinh doanh",
+        "dieu_khoan_diem": "Điều 1, Điều 2, Điều 3 (Quy chuẩn kỹ thuật và quy trình thực hiện liên thông trực tuyến trên Cổng Dịch vụ công Quốc gia)",
+        "ngay_hieu_luc": "2025-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
+      },
+      {
+        "law_id": "nd296-2026-nd-cp",
+        "so_hieu_van_ban": "Nghị định số 296/2026/NĐ-CP về đăng ký doanh nghiệp và hộ kinh doanh qua Hệ thống thông tin quốc gia",
+        "dieu_khoan_diem": "Điều 4, Điều 12, Điều 18 (Quy định cơ chế liên thông tự động, chuẩn hóa dữ liệu định danh số doanh nghiệp và hộ kinh doanh)",
+        "ngay_hieu_luc": "2026-01-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
+      },
+      {
+        "law_id": "tt68-2025-tt-btc",
+        "so_hieu_van_ban": "Thông tư số 68/2025/TT-BTC của Bộ Tài chính hướng dẫn về lệ phí đăng ký doanh nghiệp, hộ kinh doanh",
+        "dieu_khoan_diem": "Điều 3, Điều 4 (Mức thu lệ phí và quy định miễn lệ phí khi thực hiện thủ tục đăng ký trực tuyến)",
+        "ngay_hieu_luc": "2025-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
+      },
+      {
+        "law_id": "ldn2025-76-qh15",
+        "so_hieu_van_ban": "Luật sửa đổi, bổ sung một số điều của Luật Doanh nghiệp số 76/2025/QH15",
+        "dieu_khoan_diem": "Điều 1, Điều 2 (Sửa đổi, bổ sung quy định về đăng ký kinh doanh qua mạng, quyền thành lập hộ kinh doanh và doanh nghiệp)",
+        "ngay_hieu_luc": "2025-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
+      },
+      {
+        "law_id": "nd01-2021-d87",
+        "so_hieu_van_ban": "Nghị định số 01/2021/NĐ-CP về đăng ký doanh nghiệp",
+        "dieu_khoan_diem": "Điều 79, Điều 80, Điều 87 (Quy định cũ về hồ sơ và thủ tục đăng ký hộ kinh doanh)",
+        "ngay_hieu_luc": "2023-07-01",
+        "trang_thai_hieu_luc": "HẾT HIỆU LỰC",
+        "van_ban_thay_the": "Nghị định số 168/2025/NĐ-CP và Nghị định số 296/2026/NĐ-CP"
       }
     ]
   },
@@ -1743,11 +1822,51 @@
     "can_cu_phap_ly": [
       {
         "law_id": "ldn2020-d26",
-        "so_hieu_van_ban": "Luật Doanh nghiệp số 59/2020/QH14 và Nghị định số 01/2021/NĐ-CP",
-        "dieu_khoan_diem": "Điều 17, Điều 21, Điều 22, Điều 26 Luật Doanh nghiệp 2020; Điều 32 Nghị định 01/2021/NĐ-CP",
+        "so_hieu_van_ban": "Luật Doanh nghiệp số 59/2020/QH14",
+        "dieu_khoan_diem": "Điều 26, Điều 27 (Trình tự, thủ tục đăng ký doanh nghiệp)",
         "ngay_hieu_luc": "2021-01-01",
         "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
         "van_ban_thay_the": null
+      },
+      {
+        "law_id": "nd296-2026-nd-cp",
+        "so_hieu_van_ban": "Nghị định số 296/2026/NĐ-CP về đăng ký doanh nghiệp và hộ kinh doanh qua Hệ thống thông tin quốc gia",
+        "dieu_khoan_diem": "Điều 4, Điều 12, Điều 18 (Quy định cơ chế liên thông tự động, chuẩn hóa dữ liệu định danh số doanh nghiệp và hộ kinh doanh)",
+        "ngay_hieu_luc": "2026-01-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
+      },
+      {
+        "law_id": "nd168-2025-dn",
+        "so_hieu_van_ban": "Nghị định số 168/2025/NĐ-CP về đăng ký doanh nghiệp và liên thông đăng ký kinh doanh - đăng ký thuế qua môi trường điện tử",
+        "dieu_khoan_diem": "Điều 24, Điều 28, Điều 35 (Cơ chế liên thông điện tử cấp mã số doanh nghiệp và tài khoản định danh số)",
+        "ngay_hieu_luc": "2025-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
+      },
+      {
+        "law_id": "tt68-2025-tt-btc",
+        "so_hieu_van_ban": "Thông tư số 68/2025/TT-BTC của Bộ Tài chính hướng dẫn về lệ phí đăng ký doanh nghiệp, hộ kinh doanh",
+        "dieu_khoan_diem": "Điều 3, Điều 4 (Mức thu lệ phí và quy định miễn lệ phí khi thực hiện thủ tục đăng ký trực tuyến)",
+        "ngay_hieu_luc": "2025-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
+      },
+      {
+        "law_id": "ldn2025-76-qh15",
+        "so_hieu_van_ban": "Luật sửa đổi, bổ sung một số điều của Luật Doanh nghiệp số 76/2025/QH15",
+        "dieu_khoan_diem": "Điều 1, Điều 2 (Sửa đổi, bổ sung quy định về đăng ký kinh doanh qua mạng, quyền thành lập hộ kinh doanh và doanh nghiệp)",
+        "ngay_hieu_luc": "2025-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
+      },
+      {
+        "law_id": "nd01-2021-dn",
+        "so_hieu_van_ban": "Nghị định số 01/2021/NĐ-CP về đăng ký doanh nghiệp",
+        "dieu_khoan_diem": "Điều 32, Điều 33 (Quy định cũ về hồ sơ, trình tự đăng ký thành lập doanh nghiệp)",
+        "ngay_hieu_luc": "2021-01-04",
+        "trang_thai_hieu_luc": "HẾT HIỆU LỰC",
+        "van_ban_thay_the": "Nghị định số 168/2025/NĐ-CP và Nghị định số 296/2026/NĐ-CP"
       }
     ]
   },
@@ -1896,6 +2015,14 @@
         "ngay_hieu_luc": "2016-01-01",
         "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
         "van_ban_thay_the": null
+      },
+      {
+        "law_id": "lbhxh2024-thaisan",
+        "so_hieu_van_ban": "Luật Bảo hiểm xã hội số 41/2024/QH15",
+        "dieu_khoan_diem": "Điều 50, Điều 51, Điều 54 (Chế độ thai sản đối với lao động nữ và lao động nam khi vợ sinh con)",
+        "ngay_hieu_luc": "2025-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
       }
     ]
   },
@@ -1958,7 +2085,7 @@
       "linh_vuc": "Hộ tịch",
       "cap_tham_quyen": [
         "UBND cấp xã",
-        "Phòng Tư pháp thuộc UBND cấp huyện",
+        "Phòng Tư pháp thuộc UBND cấp xã",
         "Tổ chức hành nghề công chứng"
       ],
       "giai_doan_to_tung": []
@@ -2009,7 +2136,7 @@
       "linh_vuc": "Cư trú & Căn cước",
       "cap_tham_quyen": [
         "Công an cấp xã",
-        "Cơ quan quản lý căn cước Công an cấp huyện",
+        "Cơ quan quản lý căn cước Công an cấp xã",
         "Cơ quan quản lý căn cước Công an cấp tỉnh"
       ],
       "giai_doan_to_tung": []
@@ -2275,7 +2402,7 @@
       "linh_vuc": "Hộ tịch",
       "cap_tham_quyen": [
         "UBND cấp xã (người dưới 14 tuổi)",
-        "UBND cấp huyện (người từ đủ 14 tuổi trở lên)"
+        "UBND cấp xã (người từ đủ 14 tuổi trở lên)"
       ],
       "giai_doan_to_tung": []
     },
@@ -2329,7 +2456,6 @@
       "linh_vuc": "Hộ tịch",
       "cap_tham_quyen": [
         "UBND cấp xã",
-        "UBND cấp huyện",
         "Cơ quan quản lý CSDL hộ tịch (không phụ thuộc nơi cư trú)"
       ],
       "giai_doan_to_tung": []
@@ -2546,14 +2672,14 @@
       "phan_nhom": "Thủ tục hành chính",
       "linh_vuc": "Hộ tịch",
       "cap_tham_quyen": [
-        "UBND cấp huyện nơi cư trú của công dân Việt Nam (Phòng Tư pháp tham mưu)"
+        "UBND cấp xã nơi cư trú của công dân Việt Nam (Phòng Tư pháp tham mưu)"
       ],
       "giai_doan_to_tung": []
     },
     "trinh_tu_thuc_hien": [
       "Bước 1: Chuẩn bị Tờ khai ghi chú kết hôn/ly hôn kèm bản sao Bản án/Quyết định ly hôn hoặc Giấy chứng nhận kết hôn do cơ quan có thẩm quyền nước ngoài cấp (đã hợp pháp hóa lãnh sự và dịch công chứng tiếng Việt).",
-      "Bước 2: Nộp hồ sơ trực tuyến trên Cổng DVCQG hoặc trực tiếp tại Bộ phận Một cửa UBND cấp huyện.",
-      "Bước 3: Phòng Tư pháp kiểm tra, xác minh (nếu cần), trình Chủ tịch UBND cấp huyện ký cấp Trích lục ghi chú kết hôn/ly hôn."
+      "Bước 2: Nộp hồ sơ trực tuyến trên Cổng DVCQG hoặc trực tiếp tại Bộ phận Một cửa UBND cấp xã.",
+      "Bước 3: Phòng Tư pháp kiểm tra, xác minh (nếu cần), trình Chủ tịch UBND cấp xã ký cấp Trích lục ghi chú kết hôn/ly hôn."
     ],
     "thanh_phan_ho_so": {
       "giay_to_bat_buoc": [
@@ -2842,7 +2968,7 @@
       "phan_nhom": "Thủ tục hành chính",
       "linh_vuc": "Cư trú & Căn cước",
       "cap_tham_quyen": [
-        "Công an cấp huyện",
+        "Công an cấp xã",
         "Phòng Cảnh sát QLHC về TTXH Công an cấp tỉnh"
       ],
       "giai_doan_to_tung": []
@@ -2953,14 +3079,14 @@
       "phan_nhom": "Thủ tục hành chính",
       "linh_vuc": "Đất đai & Xây dựng",
       "cap_tham_quyen": [
-        "UBND cấp huyện (Phòng Tài nguyên và Môi trường tham mưu)"
+        "UBND cấp xã (Công chức Địa chính - Xây dựng cấp xã tham mưu)"
       ],
       "giai_doan_to_tung": []
     },
     "trinh_tu_thuc_hien": [
       "Bước 1: Nộp Đơn xin chuyển mục đích sử dụng đất kèm bản gốc Giấy chứng nhận quyền sử dụng đất tại Bộ phận Một cửa cấp huyện hoặc qua Cổng DVC.",
       "Bước 2: Cơ quan Tài nguyên và Môi trường kiểm tra phù hợp với quy hoạch sử dụng đất cấp huyện (Điều 116 Luật Đất đai 2024) và chuyển thông tin sang cơ quan Thuế tính tiền sử dụng đất.",
-      "Bước 3: Công dân nộp tiền sử dụng đất theo thông báo thuế, UBND cấp huyện ban hành Quyết định cho phép chuyển mục đích và cập nhật Sổ đỏ."
+      "Bước 3: Công dân nộp tiền sử dụng đất theo thông báo thuế, UBND cấp xã ban hành Quyết định cho phép chuyển mục đích và cập nhật Sổ đỏ."
     ],
     "thanh_phan_ho_so": {
       "giay_to_bat_buoc": [
@@ -3104,14 +3230,14 @@
       "phan_nhom": "Thủ tục hành chính",
       "linh_vuc": "Đất đai & Xây dựng",
       "cap_tham_quyen": [
-        "UBND cấp huyện nơi có nhà ở riêng lẻ"
+        "UBND cấp xã nơi có nhà ở riêng lẻ"
       ],
       "giai_doan_to_tung": []
     },
     "trinh_tu_thuc_hien": [
-      "Bước 1: Chuẩn bị Đơn đề nghị cấp phép sửa chữa, cải tạo nhà ở kèm bản vẽ hiện trạng, bản vẽ thiết kế cải tạo và bản sao Sổ đỏ nộp trực tuyến qua Cổng DVC hoặc tại Bộ phận Một cửa UBND cấp huyện.",
+      "Bước 1: Chuẩn bị Đơn đề nghị cấp phép sửa chữa, cải tạo nhà ở kèm bản vẽ hiện trạng, bản vẽ thiết kế cải tạo và bản sao Sổ đỏ nộp trực tuyến qua Cổng DVC hoặc tại Bộ phận Một cửa UBND cấp xã.",
       "Bước 2: Phòng Quản lý đô thị thẩm định hồ sơ, kiểm tra thực địa an toàn kết cấu chịu lực và chỉ giới xây dựng.",
-      "Bước 3: UBND cấp huyện cấp Giấy phép sửa chữa, cải tạo nhà ở riêng lẻ trong vòng 15 ngày làm việc."
+      "Bước 3: UBND cấp xã cấp Giấy phép sửa chữa, cải tạo nhà ở riêng lẻ trong vòng 15 ngày làm việc."
     ],
     "thanh_phan_ho_so": {
       "giay_to_bat_buoc": [
@@ -3265,7 +3391,7 @@
       "linh_vuc": "Giao thông & Phương tiện",
       "cap_tham_quyen": [
         "Công an cấp xã (xe máy phân cấp)",
-        "Công an cấp huyện",
+        "Công an cấp xã",
         "Phòng CSGT Công an cấp tỉnh"
       ],
       "giai_doan_to_tung": []
@@ -3521,7 +3647,7 @@
       "linh_vuc": "Giao thông & Phương tiện",
       "cap_tham_quyen": [
         "Cục Cảnh sát giao thông",
-        "Phòng CSGT / Công an cấp huyện",
+        "Phòng CSGT / Công an cấp xã",
         "Thanh tra giao thông"
       ],
       "giai_doan_to_tung": []
@@ -3859,6 +3985,14 @@
         "ngay_hieu_luc": "2016-01-01",
         "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
         "van_ban_thay_the": null
+      },
+      {
+        "law_id": "lbhxh2024-omdau",
+        "so_hieu_van_ban": "Luật Bảo hiểm xã hội số 41/2024/QH15",
+        "dieu_khoan_diem": "Điều 42, Điều 43, Điều 46 (Điều kiện, thời gian và mức hưởng chế độ ốm đau)",
+        "ngay_hieu_luc": "2025-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
       }
     ]
   },
@@ -4006,6 +4140,14 @@
         "ngay_hieu_luc": "2016-01-01",
         "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
         "van_ban_thay_the": null
+      },
+      {
+        "law_id": "lbhxh2024-tutuất",
+        "so_hieu_van_ban": "Luật Bảo hiểm xã hội số 41/2024/QH15",
+        "dieu_khoan_diem": "Điều 84, Điều 85, Điều 88 (Trợ cấp mai táng và trợ cấp tuất hàng tháng, tuất một lần)",
+        "ngay_hieu_luc": "2025-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
       }
     ]
   },
@@ -4120,7 +4262,7 @@
       "linh_vuc": "Kinh doanh & Thuế",
       "cap_tham_quyen": [
         "Phòng Đăng ký kinh doanh cấp tỉnh (Doanh nghiệp)",
-        "Phòng Tài chính - Kế hoạch cấp huyện (Hộ kinh doanh)"
+        "UBND cấp xã"
       ],
       "giai_doan_to_tung": []
     },
@@ -4159,6 +4301,14 @@
         "ngay_hieu_luc": "2021-01-01",
         "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
         "van_ban_thay_the": null
+      },
+      {
+        "law_id": "nd168-2025-tamngung",
+        "so_hieu_van_ban": "Nghị định số 168/2025/NĐ-CP và Quyết định số 36/2025/QĐ-TTg",
+        "dieu_khoan_diem": "Điều 91 (Thông báo tạm ngừng hoạt động hộ kinh doanh điện tử)",
+        "ngay_hieu_luc": "2025-07-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
       }
     ]
   },
@@ -4170,7 +4320,7 @@
       "linh_vuc": "Kinh doanh & Thuế",
       "cap_tham_quyen": [
         "Phòng Đăng ký kinh doanh cấp tỉnh (Doanh nghiệp)",
-        "Phòng Tài chính - Kế hoạch cấp huyện (Hộ kinh doanh)"
+        "UBND cấp xã"
       ],
       "giai_doan_to_tung": []
     },
@@ -4207,6 +4357,14 @@
         "so_hieu_van_ban": "Luật Doanh nghiệp số 59/2020/QH14",
         "dieu_khoan_diem": "Điều 207, Điều 208, Điều 210 (Giải thể doanh nghiệp)",
         "ngay_hieu_luc": "2021-01-01",
+        "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
+        "van_ban_thay_the": null
+      },
+      {
+        "law_id": "nd168-2025-chamdut",
+        "so_hieu_van_ban": "Nghị định số 168/2025/NĐ-CP và Quyết định số 36/2025/QĐ-TTg",
+        "dieu_khoan_diem": "Điều 92 (Chấm dứt hoạt động hộ kinh doanh liên thông đóng mã số thuế)",
+        "ngay_hieu_luc": "2025-07-01",
         "trang_thai_hieu_luc": "ĐANG HIỆU LỰC",
         "van_ban_thay_the": null
       }
@@ -4320,7 +4478,7 @@
         "Chi cục An toàn vệ sinh thực phẩm / Sở Y tế",
         "Sở Công Thương",
         "Sở NN&PTNT",
-        "UBND cấp huyện"
+        "UBND cấp xã"
       ],
       "giai_doan_to_tung": []
     },
@@ -4626,14 +4784,14 @@
       "linh_vuc": "Chính sách xã hội",
       "cap_tham_quyen": [
         "UBND cấp xã (tiếp nhận, xét duyệt ban đầu)",
-        "UBND cấp huyện (ra quyết định chi trả)"
+        "UBND cấp xã (ra quyết định chi trả)"
       ],
       "giai_doan_to_tung": []
     },
     "trinh_tu_thuc_hien": [
       "Bước 1: Đối tượng hoặc người giám hộ nộp Tờ khai đề nghị hưởng trợ cấp xã hội (Mẫu 1a–1e) kèm giấy tờ chứng minh (Giấy xác nhận khuyết tật / CCCD đủ 80 tuổi không có lương hưu) qua Cổng DVCQG hoặc UBND cấp xã.",
       "Bước 2: Hội đồng xét duyệt trợ cấp xã hội cấp xã thẩm định, niêm yết công khai 02 ngày làm việc rồi trình Phòng LĐTBXH cấp huyện.",
-      "Bước 3: Chủ tịch UBND cấp huyện ký Quyết định hưởng trợ cấp xã hội hàng tháng (mức chuẩn trợ giúp xã hội 500.000 VNĐ/tháng nhân hệ số theo Nghị định 76/2024/NĐ-CP) trong 10 ngày làm việc."
+      "Bước 3: Chủ tịch UBND cấp xã ký Quyết định hưởng trợ cấp xã hội hàng tháng (mức chuẩn trợ giúp xã hội 500.000 VNĐ/tháng nhân hệ số theo Nghị định 76/2024/NĐ-CP) trong 10 ngày làm việc."
     ],
     "thanh_phan_ho_so": {
       "giay_to_bat_buoc": [
@@ -4651,7 +4809,7 @@
     "thoi_han_giai_quyet": {
       "so_ngay_toi_da": 10,
       "don_vi_tinh": "ngày làm việc",
-      "chi_tiet": "Tổng thời gian xét duyệt từ UBND xã đến Chủ tịch UBND cấp huyện ra quyết định là 10 ngày làm việc (07 ngày tại xã + 03 ngày tại huyện)."
+      "chi_tiet": "Tổng thời gian xét duyệt từ UBND xã đến Chủ tịch UBND cấp xã ra quyết định là 10 ngày làm việc (07 ngày tại xã + 03 ngày tại huyện)."
     },
     "le_phi": {
       "muc_phi_vnd": 0,

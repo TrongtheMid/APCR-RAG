@@ -947,7 +947,8 @@
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-BH-05",
     "expected_law_ids": [
-      "lbhxh2014-d102"
+      "lbhxh2014-d102",
+      "lbhxh2024-omdau"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 7,
@@ -962,7 +963,8 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-BH-05",
     "expected_law_ids": [
-      "lbhxh2014-d102"
+      "lbhxh2014-d102",
+      "lbhxh2024-omdau"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 7,
@@ -1037,7 +1039,8 @@
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-BH-08",
     "expected_law_ids": [
-      "lbhxh2014-d66-d112"
+      "lbhxh2014-d66-d112",
+      "lbhxh2024-tutuất"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 8,
@@ -1052,7 +1055,8 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-BH-08",
     "expected_law_ids": [
-      "lbhxh2014-d66-d112"
+      "lbhxh2014-d66-d112",
+      "lbhxh2024-tutuất"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 8,
@@ -1127,7 +1131,8 @@
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-KD-05",
     "expected_law_ids": [
-      "ldn2020-d206"
+      "ldn2020-d206",
+      "nd168-2025-tamngung"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
@@ -1142,7 +1147,8 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-KD-05",
     "expected_law_ids": [
-      "ldn2020-d206"
+      "ldn2020-d206",
+      "nd168-2025-tamngung"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
@@ -1157,7 +1163,8 @@
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-KD-06",
     "expected_law_ids": [
-      "ldn2020-d207-d210"
+      "ldn2020-d207-d210",
+      "nd168-2025-chamdut"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 5,
@@ -1172,7 +1179,8 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-KD-06",
     "expected_law_ids": [
-      "ldn2020-d207-d210"
+      "ldn2020-d207-d210",
+      "nd168-2025-chamdut"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 5,
@@ -1930,7 +1938,8 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-BH-01",
     "expected_law_ids": [
-      "lbhxh2014-d60"
+      "lbhxh2014-d60",
+      "lbhxh2024-d70"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 5,
@@ -1945,7 +1954,8 @@
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-BH-01",
     "expected_law_ids": [
-      "lbhxh2014-d60"
+      "lbhxh2014-d60",
+      "lbhxh2024-d70"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 5,
@@ -1975,7 +1985,8 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-BH-03",
     "expected_law_ids": [
-      "lbhxh2014-d31"
+      "lbhxh2014-d31",
+      "lbhxh2024-thaisan"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 6,
@@ -1990,7 +2001,9 @@
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-GT-01",
     "expected_law_ids": [
-      "tt12-2017-d36"
+      "tt12-2017-d36",
+      "lttatgtdb2024",
+      "tt28-2024-tt-bca"
     ],
     "expected_muc_phi_vnd": 135000,
     "expected_so_ngay_toi_da": 5,
@@ -2005,7 +2018,9 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-GT-01",
     "expected_law_ids": [
-      "tt12-2017-d36"
+      "tt12-2017-d36",
+      "lttatgtdb2024",
+      "tt28-2024-tt-bca"
     ],
     "expected_muc_phi_vnd": 135000,
     "expected_so_ngay_toi_da": 5,
@@ -2020,7 +2035,8 @@
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHC-GT-02",
     "expected_law_ids": [
-      "tt24-2023-d7"
+      "tt24-2023-d7",
+      "tt28-2024-bca-xe"
     ],
     "expected_muc_phi_vnd": 150000,
     "expected_so_ngay_toi_da": 2,
@@ -2035,7 +2051,8 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-GT-02",
     "expected_law_ids": [
-      "tt24-2023-d7"
+      "tt24-2023-d7",
+      "tt28-2024-bca-xe"
     ],
     "expected_muc_phi_vnd": 150000,
     "expected_so_ngay_toi_da": 2,
@@ -2170,6 +2187,11 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-KD-01",
     "expected_law_ids": [
+      "nd168-2025-hkd",
+      "qd36-2025-ttg",
+      "nd296-2026-nd-cp",
+      "tt68-2025-tt-btc",
+      "ldn2025-76-qh15",
       "nd01-2021-d87"
     ],
     "expected_muc_phi_vnd": 100000,
@@ -2185,6 +2207,11 @@
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-KD-01",
     "expected_law_ids": [
+      "nd168-2025-hkd",
+      "qd36-2025-ttg",
+      "nd296-2026-nd-cp",
+      "tt68-2025-tt-btc",
+      "ldn2025-76-qh15",
       "nd01-2021-d87"
     ],
     "expected_muc_phi_vnd": 100000,
@@ -2200,7 +2227,12 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-KD-02",
     "expected_law_ids": [
-      "ldn2020-d26"
+      "ldn2020-d26",
+      "nd296-2026-nd-cp",
+      "nd168-2025-dn",
+      "tt68-2025-tt-btc",
+      "ldn2025-76-qh15",
+      "nd01-2021-dn"
     ],
     "expected_muc_phi_vnd": 50000,
     "expected_so_ngay_toi_da": 3,
@@ -2215,7 +2247,12 @@
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-KD-02",
     "expected_law_ids": [
-      "ldn2020-d26"
+      "ldn2020-d26",
+      "nd296-2026-nd-cp",
+      "nd168-2025-dn",
+      "tt68-2025-tt-btc",
+      "ldn2025-76-qh15",
+      "nd01-2021-dn"
     ],
     "expected_muc_phi_vnd": 50000,
     "expected_so_ngay_toi_da": 3,
@@ -3296,7 +3333,8 @@
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-BL-121",
     "expected_law_ids": [
-      "bltths2015-d121"
+      "bltths2015-d121",
+      "luat02-2021-bltths"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
@@ -3311,7 +3349,8 @@
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-BL-121",
     "expected_law_ids": [
-      "bltths2015-d121"
+      "bltths2015-d121",
+      "luat02-2021-bltths"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
@@ -3326,7 +3365,8 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-BL-121",
     "expected_law_ids": [
-      "bltths2015-d121"
+      "bltths2015-d121",
+      "luat02-2021-bltths"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
@@ -3341,7 +3381,8 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-BL-121",
     "expected_law_ids": [
-      "bltths2015-d121"
+      "bltths2015-d121",
+      "luat02-2021-bltths"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
@@ -3356,7 +3397,8 @@
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-BL-121",
     "expected_law_ids": [
-      "bltths2015-d121"
+      "bltths2015-d121",
+      "luat02-2021-bltths"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
@@ -3371,7 +3413,8 @@
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-BL-121",
     "expected_law_ids": [
-      "bltths2015-d121"
+      "bltths2015-d121",
+      "luat02-2021-bltths"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
@@ -3386,7 +3429,8 @@
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHS-BL-121",
     "expected_law_ids": [
-      "bltths2015-d121"
+      "bltths2015-d121",
+      "luat02-2021-bltths"
     ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
