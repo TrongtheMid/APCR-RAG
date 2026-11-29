@@ -7,7 +7,7 @@ KIẾN TRÚC: CLEAN & MODULAR ARCHITECTURE (8 PACKAGE CHUYÊN BIỆT TRONG src/)
 GIẢNG VIÊN HƯỚNG DẪN: TS. NGHIÊM NGUYỄN VIỆT DŨNG
 ================================================================================
 
-1. NGUYỄN HỮU HẢI LONG
+1. NGUYỄN HỮU HẢI LONG (MSV: 24020208)
 --------------------------------------------------------------------------------
 - Vai trò chính: Phụ trách Dữ liệu Chuẩn hóa, Package `src/retriever/` (Retriever Agent & Hybrid Search Engine)
 - Danh sách package & file đảm nhiệm:
@@ -44,7 +44,7 @@ GIẢNG VIÊN HƯỚNG DẪN: TS. NGHIÊM NGUYỄN VIỆT DŨNG
         thủ tục/số hiệu điều luật và phát hiện văn bản hết hiệu lực.
   + src/retriever_agent.py (Facade tương thích ngược)
 
-2. VŨ GIA ANH ĐỨC
+2. VŨ GIA ANH ĐỨC (MSV: 24020082)
 --------------------------------------------------------------------------------
 - Vai trò chính: Phụ trách Package `src/consultant/` (Consultant Agent & Lập luận IRAC) và Package `src/baseline/` (Hệ thống Baseline đối chứng)
 - Danh sách package & file đảm nhiệm:
@@ -80,7 +80,7 @@ GIẢNG VIÊN HƯỚNG DẪN: TS. NGHIÊM NGUYỄN VIỆT DŨNG
         thời gian, không tách cấu trúc 6 trường, không có Judge Agent kiểm chứng 2 lớp).
   + src/consultant_agent.py & src/baseline_single_agent.py (Facade tương thích ngược)
 
-3. PHẠM ĐỨC TRỌNG
+3. PHẠM ĐỨC TRỌNG (MSV: 24020334)
 --------------------------------------------------------------------------------
 - Vai trò chính: Phụ trách Package `src/judge/` (Judge Agent 2 lớp), Package `src/workflow/` (Điều phối LangGraph), Package `src/evaluation/` (Đánh giá thực nghiệm) & Giao diện Cổng dịch vụ `app_streamlit.py`
 - Danh sách package & file đảm nhiệm:

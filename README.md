@@ -3,7 +3,7 @@
 > **Hệ thống Multi-Agent RAG Tư vấn Thủ tục Hành chính Công và Tố tụng Hình sự**  
 > **Học phần:** INT 3507 2 — Các vấn đề hiện đại của Công nghệ Thông tin  
 > **Giảng viên hướng dẫn:** TS. Nghiêm Nguyễn Việt Dũng  
-> **Nhóm 9:** Phạm Đức Trọng · Vũ Gia Anh Đức · Nguyễn Hữu Hải Long
+> **Nhóm 9:** Phạm Đức Trọng (24020334) · Vũ Gia Anh Đức (24020082) · Nguyễn Hữu Hải Long (24020208)
 
 ---
 
