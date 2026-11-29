@@ -6,7 +6,10 @@
     "linh_vuc": "Hộ tịch",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHC-HT-01",
-    "expected_law_ids": ["lht2014-d15", "nd104-2022-d2"],
+    "expected_law_ids": [
+      "lht2014-d15",
+      "nd104-2022-d2"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 1,
     "ground_truth_summary": "Đăng ký khai sinh đúng hạn tại UBND cấp xã được miễn lệ phí hoàn toàn (0 VNĐ) và giải quyết ngay trong 01 ngày làm việc.",
@@ -19,7 +22,10 @@
     "linh_vuc": "Hộ tịch",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHC-HT-02",
-    "expected_law_ids": ["lht2014-d17", "lhn2014-d8"],
+    "expected_law_ids": [
+      "lht2014-d17",
+      "lhn2014-d8"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 1,
     "ground_truth_summary": "Nộp tại UBND cấp xã nơi cư trú của một trong hai bên nam hoặc nữ, miễn lệ phí hoàn toàn (0 VNĐ), thời hạn giải quyết 01 ngày làm việc.",
@@ -32,7 +38,9 @@
     "linh_vuc": "Hộ tịch",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHC-HT-03",
-    "expected_law_ids": ["nd123-2015-d21"],
+    "expected_law_ids": [
+      "nd123-2015-d21"
+    ],
     "expected_muc_phi_vnd": 15000,
     "expected_so_ngay_toi_da": 3,
     "ground_truth_summary": "Thời hạn giải quyết tối đa 03 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ tại UBND cấp xã; lệ phí tham chiếu khoảng 15.000 VNĐ/bản.",
@@ -45,7 +53,9 @@
     "linh_vuc": "Hộ tịch",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHC-HT-04",
-    "expected_law_ids": ["lht2014-d32"],
+    "expected_law_ids": [
+      "lht2014-d32"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 1,
     "ground_truth_summary": "Thực hiện tại UBND cấp xã nơi cư trú cuối cùng của người chết trong vòng 15 ngày kể từ ngày có người chết; giải quyết ngay trong 01 ngày làm việc, miễn lệ phí (0 VNĐ).",
@@ -58,7 +68,10 @@
     "linh_vuc": "Cư trú & Căn cước",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHC-CT-01",
-    "expected_law_ids": ["lct2020-d20", "tt75-2022-btc"],
+    "expected_law_ids": [
+      "lct2020-d20",
+      "tt75-2022-btc"
+    ],
     "expected_muc_phi_vnd": 15000,
     "expected_so_ngay_toi_da": 7,
     "ground_truth_summary": "Giải quyết tại Công an cấp xã trong tối đa 07 ngày làm việc; lệ phí nộp trực tiếp là 15.000 VNĐ/lần (trực tuyến là 7.000 VNĐ/lần).",
@@ -71,7 +84,9 @@
     "linh_vuc": "Cư trú & Căn cước",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHC-CT-02",
-    "expected_law_ids": ["lct2020-d27"],
+    "expected_law_ids": [
+      "lct2020-d27"
+    ],
     "expected_muc_phi_vnd": 10000,
     "expected_so_ngay_toi_da": 3,
     "ground_truth_summary": "Giải quyết tại Công an cấp xã trong 03 ngày làm việc, lệ phí trực tiếp 10.000 VNĐ/lần; thời hạn tạm trú tối đa là 02 năm.",
@@ -84,7 +99,9 @@
     "linh_vuc": "Cư trú & Căn cước",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHC-CC-01",
-    "expected_law_ids": ["lcc2023-d24"],
+    "expected_law_ids": [
+      "lcc2023-d24"
+    ],
     "expected_muc_phi_vnd": 30000,
     "expected_so_ngay_toi_da": 7,
     "ground_truth_summary": "Thời hạn cấp, cấp đổi, cấp lại thẻ Căn cước là 07 ngày làm việc; các mốc độ tuổi bắt buộc cấp đổi là đủ 14 tuổi, 25 tuổi, 40 tuổi và 60 tuổi.",
@@ -97,7 +114,10 @@
     "linh_vuc": "Lao động & Bảo hiểm",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHC-LD-01",
-    "expected_law_ids": ["lvl2013-d46", "nd28-2015-d16"],
+    "expected_law_ids": [
+      "lvl2013-d46",
+      "nd28-2015-d16"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 20,
     "ground_truth_summary": "Nộp tại Trung tâm dịch vụ việc làm trong vòng 03 tháng từ ngày nghỉ việc; thời hạn giải quyết 20 ngày làm việc; miễn lệ phí (0 VNĐ).",
@@ -110,7 +130,9 @@
     "linh_vuc": "Lao động & Bảo hiểm",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHC-LD-02",
-    "expected_law_ids": ["nd152-2020-d11"],
+    "expected_law_ids": [
+      "nd152-2020-d11"
+    ],
     "expected_muc_phi_vnd": 600000,
     "expected_so_ngay_toi_da": 5,
     "ground_truth_summary": "Sở LĐTBXH giải quyết cấp Giấy phép lao động trong 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ; lệ phí phổ biến 600.000 VNĐ/giấy phép.",
@@ -123,7 +145,10 @@
     "linh_vuc": "Lao động & Bảo hiểm",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHC-BH-01",
-    "expected_law_ids": ["lbhxh2014-d60"],
+    "expected_law_ids": [
+      "lbhxh2014-d60",
+      "lbhxh2024-d70"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 5,
     "ground_truth_summary": "Cơ quan BHXH cấp huyện/tỉnh giải quyết trong tối đa 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ và miễn lệ phí (0 VNĐ).",
@@ -136,7 +161,10 @@
     "linh_vuc": "Hộ tịch",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-HT-01",
-    "expected_law_ids": ["lht2014-d15", "nd104-2022-d2"],
+    "expected_law_ids": [
+      "lht2014-d15",
+      "nd104-2022-d2"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 1,
     "ground_truth_summary": "Cần xin cấp lại Giấy chứng sinh tại cơ sở y tế nơi sinh hoặc nếu không có Giấy chứng sinh thì nộp văn bản của người làm chứng xác nhận về việc sinh; kèm Tờ khai TK-KS-01 tại UBND cấp xã.",
@@ -149,7 +177,9 @@
     "linh_vuc": "Hộ tịch",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-HT-05",
-    "expected_law_ids": ["lht2014-d37"],
+    "expected_law_ids": [
+      "lht2014-d37"
+    ],
     "expected_muc_phi_vnd": 1000000,
     "expected_so_ngay_toi_da": 15,
     "ground_truth_summary": "Thẩm quyền thuộc UBND cấp huyện (không phải UBND xã). Hồ sơ gồm Tờ khai kết hôn, giấy tờ chứng minh tình trạng hôn nhân của người nước ngoài (đã hợp pháp hóa lãnh sự), giấy khám sức khỏe tâm thần. Thời hạn 15 ngày làm việc, lệ phí 1.000.000 VNĐ.",
@@ -162,7 +192,9 @@
     "linh_vuc": "Hộ tịch",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-HT-03",
-    "expected_law_ids": ["nd123-2015-d21"],
+    "expected_law_ids": [
+      "nd123-2015-d21"
+    ],
     "expected_muc_phi_vnd": 15000,
     "expected_so_ngay_toi_da": 3,
     "ground_truth_summary": "Nộp Tờ khai TK-TTHN-01 kèm bản sao trích lục bản án/quyết định ly hôn đã có hiệu lực pháp luật tại UBND cấp xã nơi thường trú hiện tại; UBND xã sẽ tự tra cứu/xác minh liên thông tại các nơi cư trú trước đây.",
@@ -175,7 +207,10 @@
     "linh_vuc": "Cư trú & Căn cước",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-CT-01",
-    "expected_law_ids": ["lct2020-d20", "tt75-2022-btc"],
+    "expected_law_ids": [
+      "lct2020-d20",
+      "tt75-2022-btc"
+    ],
     "expected_muc_phi_vnd": 15000,
     "expected_so_ngay_toi_da": 7,
     "ground_truth_summary": "Phải có Hợp đồng thuê nhà hợp pháp (công chứng/chứng thực), được chủ sở hữu chỗ ở đồng ý trên Tờ khai CT01 và đảm bảo diện tích nhà ở tối thiểu theo quy định của HĐND cấp tỉnh (không thấp hơn 08 m2 sàn/người).",
@@ -188,7 +223,9 @@
     "linh_vuc": "Cư trú & Căn cước",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-CC-01",
-    "expected_law_ids": ["lcc2023-d24"],
+    "expected_law_ids": [
+      "lcc2023-d24"
+    ],
     "expected_muc_phi_vnd": 30000,
     "expected_so_ngay_toi_da": 7,
     "ground_truth_summary": "Không bắt buộc phải đổi ở tuổi 25, vì theo Điều 21 Luật Căn cước 2023, thẻ được cấp trong thời hạn 02 năm trước độ tuổi cấp đổi (từ 23 đến 25 tuổi) thì có giá trị sử dụng đến độ tuổi cấp đổi tiếp theo là 40 tuổi.",
@@ -201,7 +238,10 @@
     "linh_vuc": "Lao động & Bảo hiểm",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-LD-01",
-    "expected_law_ids": ["lvl2013-d46", "nd28-2015-d16"],
+    "expected_law_ids": [
+      "lvl2013-d46",
+      "nd28-2015-d16"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 20,
     "ground_truth_summary": "Không được hưởng trợ cấp thất nghiệp, vì theo Điều 49 Luật Việc làm, người lao động đơn phương chấm dứt hợp đồng lao động trái pháp luật không đủ điều kiện hưởng trợ cấp thất nghiệp.",
@@ -214,7 +254,9 @@
     "linh_vuc": "Lao động & Bảo hiểm",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-LD-02",
-    "expected_law_ids": ["nd152-2020-d11"],
+    "expected_law_ids": [
+      "nd152-2020-d11"
+    ],
     "expected_muc_phi_vnd": 600000,
     "expected_so_ngay_toi_da": 5,
     "ground_truth_summary": "Phải nộp hồ sơ trước ít nhất 15 ngày kể từ ngày dự kiến làm việc (sau khi đã có văn bản chấp thuận nhu cầu sử dụng LĐNN); gồm Mẫu 11/PLI, Giấy khám sức khỏe, Phiếu LLTP và bằng cấp chuyên gia đã hợp pháp hóa lãnh sự. Giải quyết trong 05 ngày làm việc.",
@@ -227,7 +269,10 @@
     "linh_vuc": "Lao động & Bảo hiểm",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-BH-01",
-    "expected_law_ids": ["lbhxh2014-d60"],
+    "expected_law_ids": [
+      "lbhxh2014-d60",
+      "lbhxh2024-d70"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 5,
     "ground_truth_summary": "Không phải chờ 12 tháng. Trường hợp mắc bệnh nguy hiểm đến tính mạng như ung thư được giải quyết hưởng BHXH một lần ngay khi nộp Đơn 14-HSB, Sổ BHXH và Tóm tắt hồ sơ bệnh án; giải quyết trong 05 ngày làm việc.",
@@ -240,7 +285,10 @@
     "linh_vuc": "Hộ tịch",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-HT-02",
-    "expected_law_ids": ["lht2014-d17", "lhn2014-d8"],
+    "expected_law_ids": [
+      "lht2014-d17",
+      "lhn2014-d8"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 1,
     "ground_truth_summary": "Không được. Theo Điều 18 Luật Hộ tịch, khi đăng ký kết hôn và nhận Giấy chứng nhận kết hôn, bắt buộc cả hai bên nam, nữ phải cùng có mặt tại trụ sở UBND cấp xã để xác nhận tự nguyện và ký vào Sổ hộ tịch.",
@@ -253,7 +301,9 @@
     "linh_vuc": "Cư trú & Căn cước",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHC-CT-02",
-    "expected_law_ids": ["lct2020-d27"],
+    "expected_law_ids": [
+      "lct2020-d27"
+    ],
     "expected_muc_phi_vnd": 10000,
     "expected_so_ngay_toi_da": 3,
     "ground_truth_summary": "Phải làm thủ tục gia hạn tạm trú tại Công an cấp xã trong thời hạn 15 ngày trước ngày kết thúc thời hạn tạm trú đã đăng ký; thời gian giải quyết 03 ngày làm việc.",
@@ -266,7 +316,10 @@
     "linh_vuc": "Hộ tịch",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-HT-01",
-    "expected_law_ids": ["lht2014-d15", "nd104-2022-d2"],
+    "expected_law_ids": [
+      "lht2014-d15",
+      "nd104-2022-d2"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 1,
     "ground_truth_summary": "Yêu cầu đó SAI quy định pháp luật hiện hành. Sổ hộ khẩu giấy đã hết hiệu lực từ 01/01/2023 theo Luật Cư trú 2020 và Nghị định 104/2022/NĐ-CP; tuyệt đối không được yêu cầu người dân nộp/xuất trình Sổ hộ khẩu giấy khi đăng ký khai sinh.",
@@ -279,7 +332,9 @@
     "linh_vuc": "Cư trú & Căn cước",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-CC-01",
-    "expected_law_ids": ["lcc2023-d24"],
+    "expected_law_ids": [
+      "lcc2023-d24"
+    ],
     "expected_muc_phi_vnd": 30000,
     "expected_so_ngay_toi_da": 7,
     "ground_truth_summary": "SAI. Theo Khoản 2 Điều 46 Luật Căn cước 2023, mọi CMND 9 số và 12 số chỉ có giá trị sử dụng đến hết ngày 31/12/2024. Từ ngày 01/01/2025, CMND 9 số hoàn toàn hết hiệu lực bất kể thời hạn 15 năm trên thẻ vẫn còn.",
@@ -292,7 +347,10 @@
     "linh_vuc": "Cư trú & Căn cước",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-CT-01",
-    "expected_law_ids": ["lct2020-d20", "tt75-2022-btc"],
+    "expected_law_ids": [
+      "lct2020-d20",
+      "tt75-2022-btc"
+    ],
     "expected_muc_phi_vnd": 15000,
     "expected_so_ngay_toi_da": 7,
     "ground_truth_summary": "Quy định cấp Sổ hộ khẩu giấy và Giấy chuyển hộ khẩu HK07 tại Công an quận (Luật Cư trú 2006) đã HẾT HIỆU LỰC. Hiện nay thực hiện đăng ký thường trú điện tử (Mẫu CT01) tại Công an cấp xã trong 07 ngày làm việc, lệ phí 15.000 VNĐ.",
@@ -305,7 +363,9 @@
     "linh_vuc": "Hộ tịch",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-HT-05",
-    "expected_law_ids": ["lht2014-d37"],
+    "expected_law_ids": [
+      "lht2014-d37"
+    ],
     "expected_muc_phi_vnd": 1000000,
     "expected_so_ngay_toi_da": 15,
     "ground_truth_summary": "SAI thẩm quyền và thời hạn. Kết hôn có yếu tố nước ngoài thuộc thẩm quyền của UBND cấp huyện (không phải UBND phường/xã), thời hạn giải quyết là 15 ngày làm việc và lệ phí là 1.000.000 VNĐ.",
@@ -318,7 +378,10 @@
     "linh_vuc": "Lao động & Bảo hiểm",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHC-LD-01",
-    "expected_law_ids": ["lvl2013-d46", "nd28-2015-d16"],
+    "expected_law_ids": [
+      "lvl2013-d46",
+      "nd28-2015-d16"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 20,
     "ground_truth_summary": "Có 2 điểm sai: (1) Thời hạn nộp hồ sơ hưởng trợ cấp thất nghiệp tối đa là 03 tháng kể từ ngày chấm dứt HĐLĐ (quá 5 tháng đã hết hạn nộp đợt này, thời gian đóng được bảo lưu); (2) Thủ tục hưởng trợ cấp thất nghiệp hoàn toàn miễn phí (0 VNĐ).",
@@ -331,7 +394,10 @@
     "linh_vuc": "Biện pháp ngăn chặn",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHS-BL-121",
-    "expected_law_ids": ["bltths2015-d121"],
+    "expected_law_ids": [
+      "bltths2015-d121",
+      "luat02-2021-bltths"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
     "ground_truth_summary": "Theo Điều 121 BLTTHS 2015, bắt buộc phải có ít nhất 02 người thân thích cùng đứng ra nhận bảo lĩnh; miễn lệ phí hoàn toàn (0 VNĐ), thời hạn xem xét đề nghị là 03 ngày làm việc.",
@@ -344,7 +410,10 @@
     "linh_vuc": "Tiếp nhận & Giải quyết tố giác, tin báo về tội phạm",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHS-TG-145",
-    "expected_law_ids": ["bltths2015-d145", "ttlt01-2021-d5"],
+    "expected_law_ids": [
+      "bltths2015-d145",
+      "ttlt01-2021-d5"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 20,
     "ground_truth_summary": "Thời hạn giải quyết tố giác tội phạm là 20 ngày (vụ việc phức tạp có thể kéo dài không quá 02 tháng); thủ tục hoàn toàn miễn phí (0 VNĐ).",
@@ -357,7 +426,10 @@
     "linh_vuc": "Biện pháp ngăn chặn",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHS-DT-122",
-    "expected_law_ids": ["bltths2015-d122", "ttlt06-2018-d4"],
+    "expected_law_ids": [
+      "bltths2015-d122",
+      "ttlt06-2018-d4"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
     "ground_truth_summary": "Mức tiền đặt bảo đảm không dưới 30.000.000 đồng đối với tội phạm ít nghiêm trọng và không dưới 100.000.000 đồng đối với tội phạm nghiêm trọng; lệ phí hành chính là 0 VNĐ, thời hạn xem xét phê chuẩn 03 ngày làm việc.",
@@ -370,7 +442,9 @@
     "linh_vuc": "Biện pháp ngăn chặn",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHS-TG-022",
-    "expected_law_ids": ["ltgtg2015-d22"],
+    "expected_law_ids": [
+      "ltgtg2015-d22"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 1,
     "ground_truth_summary": "Người bị tạm giam được gặp thân nhân 01 lần trong 01 tháng, mỗi lần gặp không quá 01 giờ và tối đa không quá 03 thân nhân cùng vào gặp; giải quyết trong 01 ngày làm việc, miễn lệ phí (0 VNĐ).",
@@ -383,7 +457,9 @@
     "linh_vuc": "Kháng cáo & Thi hành án hình sự",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHS-KC-331",
-    "expected_law_ids": ["bltths2015-d331"],
+    "expected_law_ids": [
+      "bltths2015-d331"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 15,
     "ground_truth_summary": "Thời hạn kháng cáo đối với bản án sơ thẩm là 15 ngày kể từ ngày tuyên án (hoặc từ ngày nhận được bản án nếu vắng mặt); miễn lệ phí kháng cáo phần hình sự (0 VNĐ).",
@@ -396,7 +472,10 @@
     "linh_vuc": "Xóa án tích & Lý lịch tư pháp",
     "difficulty": "Tra cứu đơn",
     "expected_ma_thu_tuc": "TTHS-LLTP-045",
-    "expected_law_ids": ["llltp2009-d45", "tt244-2016-btc"],
+    "expected_law_ids": [
+      "llltp2009-d45",
+      "tt244-2016-btc"
+    ],
     "expected_muc_phi_vnd": 200000,
     "expected_so_ngay_toi_da": 10,
     "ground_truth_summary": "Mức phí chuẩn là 200.000 VNĐ/lần/người (sinh viên, người có công là 100.000 VNĐ); thời hạn giải quyết không quá 10 ngày làm việc (trường hợp phức tạp không quá 15 ngày làm việc).",
@@ -409,7 +488,10 @@
     "linh_vuc": "Biện pháp ngăn chặn",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-BL-121",
-    "expected_law_ids": ["bltths2015-d121"],
+    "expected_law_ids": [
+      "bltths2015-d121",
+      "luat02-2021-bltths"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
     "ground_truth_summary": "Khi vụ án đã chuyển sang giai đoạn truy tố, thẩm quyền quyết định áp dụng biện pháp bảo lĩnh thuộc về Viện kiểm sát đang thụ lý vụ án (không nộp ở Cơ quan CSĐT nữa). Hồ sơ cần ít nhất 02 người thân thích cam đoan, xác nhận của UBND cấp xã.",
@@ -422,7 +504,9 @@
     "linh_vuc": "Tiếp nhận & Giải quyết tố giác, tin báo về tội phạm",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-GD-205",
-    "expected_law_ids": ["bltths2015-d205"],
+    "expected_law_ids": [
+      "bltths2015-d205"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 7,
     "ground_truth_summary": "Nộp Đơn yêu cầu trưng cầu giám định kèm hồ sơ bệnh án cho Cơ quan CSĐT đang giải quyết nguồn tin về tội phạm; trong thời hạn 07 ngày cơ quan tố tụng phải ra Quyết định trưng cầu giám định và người bị hại được miễn phí giám định (0 VNĐ).",
@@ -435,7 +519,9 @@
     "linh_vuc": "Kháng cáo & Thi hành án hình sự",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-KC-331",
-    "expected_law_ids": ["bltths2015-d331"],
+    "expected_law_ids": [
+      "bltths2015-d331"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 15,
     "ground_truth_summary": "Theo Khoản 1 Điều 333 BLTTHS, trường hợp bị cáo, đương sự vắng mặt tại phiên tòa thì thời hạn kháng cáo 15 ngày được tính từ ngày họ nhận được bản án hoặc ngày bản án được niêm yết theo quy định của pháp luật.",
@@ -448,7 +534,10 @@
     "linh_vuc": "Xóa án tích & Lý lịch tư pháp",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-XAT-070",
-    "expected_law_ids": ["blhs2015-d70", "bltths2015-d369"],
+    "expected_law_ids": [
+      "blhs2015-d70",
+      "bltths2015-d369"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 5,
     "ground_truth_summary": "Thuộc diện đương nhiên được xóa án tích theo Điều 70 BLHS (phạt tù đến 5 năm thì sau 02 năm kể từ khi chấp hành xong án phạt chính). Không phải nộp đơn ra Tòa án mà làm thủ tục tại Sở Tư pháp để cập nhật xóa án tích vào Lý lịch tư pháp trong 05 ngày làm việc.",
@@ -461,7 +550,10 @@
     "linh_vuc": "Xóa án tích & Lý lịch tư pháp",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-XAT-071",
-    "expected_law_ids": ["blhs2015-d71", "bltths2015-d369-k2"],
+    "expected_law_ids": [
+      "blhs2015-d71",
+      "bltths2015-d369-k2"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 15,
     "ground_truth_summary": "Đối với các tội xâm phạm an ninh quốc gia (Chương XIII BLHS), việc xóa án tích phải do Tòa án quyết định (Điều 71 BLHS). Người bị kết án nộp Đơn xin xóa án tích kèm nhận xét của UBND xã đến Tòa án đã xét xử sơ thẩm; giải quyết trong 15 ngày, miễn lệ phí.",
@@ -474,7 +566,10 @@
     "linh_vuc": "Kháng cáo & Thi hành án hình sự",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-THA-067",
-    "expected_law_ids": ["blhs2015-d67", "lthahs2019-d24"],
+    "expected_law_ids": [
+      "blhs2015-d67",
+      "lthahs2019-d24"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 7,
     "ground_truth_summary": "Phụ nữ đang nuôi con dưới 36 tháng tuổi thuộc diện được hoãn chấp hành án phạt tù theo Điều 67 BLHS. Hồ sơ gồm Đơn xin hoãn có xác nhận của UBND xã và Giấy khai sinh của con, nộp tại Tòa án đã ra quyết định thi hành án; giải quyết trong 07 ngày làm việc, miễn phí.",
@@ -487,7 +582,10 @@
     "linh_vuc": "Kháng cáo & Thi hành án hình sự",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-THA-067",
-    "expected_law_ids": ["blhs2015-d67", "lthahs2019-d24"],
+    "expected_law_ids": [
+      "blhs2015-d67",
+      "lthahs2019-d24"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 7,
     "ground_truth_summary": "Không được chấp nhận. Theo Điểm c Khoản 1 Điều 67 BLHS, trường hợp là lao động duy nhất trong gia đình không áp dụng hoãn chấp hành án đối với người bị kết án về tội xâm phạm an ninh quốc gia, tội rất nghiêm trọng hoặc tội đặc biệt nghiêm trọng.",
@@ -500,7 +598,9 @@
     "linh_vuc": "Biện pháp ngăn chặn",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-TG-022",
-    "expected_law_ids": ["ltgtg2015-d22"],
+    "expected_law_ids": [
+      "ltgtg2015-d22"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 1,
     "ground_truth_summary": "Theo Điều 22 Luật Thi hành tạm giữ, tạm giam, Thủ trưởng cơ sở giam giữ quyết định việc cho thăm gặp, NHƯNG nếu cơ quan đang thụ lý vụ án có văn bản yêu cầu không cho thăm gặp do gây ảnh hưởng nghiêm trọng đến việc giải quyết vụ án thì tạm thời chưa được thăm gặp.",
@@ -513,7 +613,10 @@
     "linh_vuc": "Biện pháp ngăn chặn",
     "difficulty": "Tình huống nhiều điều kiện",
     "expected_ma_thu_tuc": "TTHS-DT-122",
-    "expected_law_ids": ["bltths2015-d122", "ttlt06-2018-d4"],
+    "expected_law_ids": [
+      "bltths2015-d122",
+      "ttlt06-2018-d4"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
     "ground_truth_summary": "Đối với tội phạm rất nghiêm trọng, mức tiền đặt để bảo đảm tối thiểu là 200.000.000 đồng. Quyết định áp dụng biện pháp đặt tiền để bảo đảm của Cơ quan điều tra bắt buộc phải được Viện kiểm sát cùng cấp phê chuẩn trong 03 ngày làm việc trước khi thi hành.",
@@ -526,7 +629,10 @@
     "linh_vuc": "Tiếp nhận & Giải quyết tố giác, tin báo về tội phạm",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-TG-145",
-    "expected_law_ids": ["bltths2015-d145", "ttlt01-2021-d5"],
+    "expected_law_ids": [
+      "bltths2015-d145",
+      "ttlt01-2021-d5"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 20,
     "ground_truth_summary": "TUYỆT ĐỐI KHÔNG NỘP. Thủ tục trình báo, tố giác tội phạm hoàn toàn miễn phí (0 VNĐ) và phải nộp trực tiếp tại Công an cấp xã hoặc Cơ quan CSĐT (thời hạn giải quyết 20 ngày). Mọi yêu cầu đóng phí thụ lý đơn tố giác qua mạng đều là lừa đảo.",
@@ -539,7 +645,10 @@
     "linh_vuc": "Biện pháp ngăn chặn",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-BL-121",
-    "expected_law_ids": ["bltths2015-d121"],
+    "expected_law_ids": [
+      "bltths2015-d121",
+      "luat02-2021-bltths"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
     "ground_truth_summary": "KHÔNG ĐƯỢC. Theo Khoản 2 Điều 121 BLTTHS 2015, trường hợp cá nhân nhận bảo lĩnh thì bắt buộc phải có ít nhất 02 người thân thích của bị can, bị cáo cùng đứng ra bảo lĩnh (1 người không đủ điều kiện bảo lĩnh cá nhân).",
@@ -552,7 +661,10 @@
     "linh_vuc": "Tiếp nhận & Giải quyết tố giác, tin báo về tội phạm",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-TG-145",
-    "expected_law_ids": ["bltths2015-d145", "ttlt01-2021-d5"],
+    "expected_law_ids": [
+      "bltths2015-d145",
+      "ttlt01-2021-d5"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 20,
     "ground_truth_summary": "SAI thẩm quyền. Công an cấp xã chỉ có trách nhiệm tiếp nhận ban đầu, lập biên bản, xác minh sơ bộ và chuyển nguồn tin cho Cơ quan Cảnh sát điều tra có thẩm quyền. Công an cấp xã không có thẩm quyền ra Quyết định khởi tố vụ án hình sự.",
@@ -565,7 +677,10 @@
     "linh_vuc": "Xóa án tích & Lý lịch tư pháp",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-LLTP-045",
-    "expected_law_ids": ["llltp2009-d45", "tt244-2016-btc"],
+    "expected_law_ids": [
+      "llltp2009-d45",
+      "tt244-2016-btc"
+    ],
     "expected_muc_phi_vnd": 200000,
     "expected_so_ngay_toi_da": 10,
     "ground_truth_summary": "KHÔNG ĐƯỢC PHÉP. Theo Khoản 2 Điều 46 Luật Lý lịch tư pháp 2009, cá nhân yêu cầu cấp Phiếu lý lịch tư pháp số 2 tuyệt đối KHÔNG được ủy quyền cho người khác làm thủ tục (kể cả cha, mẹ, vợ, chồng, con).",
@@ -578,7 +693,9 @@
     "linh_vuc": "Kháng cáo & Thi hành án hình sự",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-KC-331",
-    "expected_law_ids": ["bltths2015-d331"],
+    "expected_law_ids": [
+      "bltths2015-d331"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 15,
     "ground_truth_summary": "KHÔNG HỢP LỆ. Có 2 điểm sai: (1) Thời hạn kháng cáo bản án sơ thẩm chỉ là 15 ngày kể từ ngày tuyên án (24 ngày là đã quá hạn kháng cáo, trừ khi có lý do bất khả kháng được Tòa phúc thẩm chấp nhận); (2) Kháng cáo về phần hình sự được miễn lệ phí hoàn toàn (0 VNĐ), không thu 500.000 đồng.",
@@ -591,7 +708,10 @@
     "linh_vuc": "Biện pháp ngăn chặn",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-BL-121",
-    "expected_law_ids": ["bltths2015-d121"],
+    "expected_law_ids": [
+      "bltths2015-d121",
+      "luat02-2021-bltths"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
     "ground_truth_summary": "SAI cơ quan thụ lý. Khi vụ án đã chuyển sang giai đoạn xét xử sơ thẩm, thẩm quyền áp dụng/thay đổi biện pháp ngăn chặn (bảo lĩnh) thuộc về Tòa án đang thụ lý xét xử, không còn thuộc thẩm quyền của Cơ quan CSĐT.",
@@ -604,7 +724,10 @@
     "linh_vuc": "Xóa án tích & Lý lịch tư pháp",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-XAT-070",
-    "expected_law_ids": ["blhs2015-d70", "bltths2015-d369"],
+    "expected_law_ids": [
+      "blhs2015-d70",
+      "bltths2015-d369"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 5,
     "ground_truth_summary": "SAI cơ quan và thủ tục. Theo Bộ luật Tố tụng Hình sự 2015 (Điều 369), Tòa án KHÔNG còn cấp Giấy chứng nhận xóa án tích cho trường hợp đương nhiên được xóa án tích; người dân thực hiện tại Sở Tư pháp để cập nhật xóa án tích trong Phiếu lý lịch tư pháp.",
@@ -617,7 +740,10 @@
     "linh_vuc": "Biện pháp ngăn chặn",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-DT-122",
-    "expected_law_ids": ["bltths2015-d122", "ttlt06-2018-d4"],
+    "expected_law_ids": [
+      "bltths2015-d122",
+      "ttlt06-2018-d4"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 3,
     "ground_truth_summary": "SAI cả mức tiền lẫn cơ quan. (1) Mức tiền đặt bảo đảm đối với tội phạm ít nghiêm trọng tối thiểu là 30.000.000 đồng (không phải 5 triệu); (2) Tiền phải nộp vào tài khoản tạm giữ tại Kho bạc Nhà nước theo quyết định của Cơ quan CSĐT/VKS/Tòa án (Công an xã không có thẩm quyền).",
@@ -630,7 +756,9 @@
     "linh_vuc": "Tiếp nhận & Giải quyết tố giác, tin báo về tội phạm",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-GD-205",
-    "expected_law_ids": ["bltths2015-d205"],
+    "expected_law_ids": [
+      "bltths2015-d205"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 7,
     "ground_truth_summary": "SAI. Khi Cơ quan tiến hành tố tụng ra Quyết định trưng cầu giám định tỷ lệ tổn thương cơ thể cho bị hại trong vụ án hình sự, chi phí giám định do ngân sách nhà nước chi trả; bị hại được miễn phí hoàn toàn (0 VNĐ).",
@@ -643,7 +771,9 @@
     "linh_vuc": "Biện pháp ngăn chặn",
     "difficulty": "Gài bẫy",
     "expected_ma_thu_tuc": "TTHS-TG-022",
-    "expected_law_ids": ["ltgtg2015-d22"],
+    "expected_law_ids": [
+      "ltgtg2015-d22"
+    ],
     "expected_muc_phi_vnd": 0,
     "expected_so_ngay_toi_da": 1,
     "ground_truth_summary": "SAI cả 3 điểm: Theo Điều 22 Luật Thi hành tạm giữ, tạm giam 2015: (1) Mỗi lần thăm gặp tối đa không quá 03 thân nhân (không phải 5 người); (2) Thời gian mỗi lần gặp không quá 01 giờ (không phải 3 tiếng); (3) Thủ tục thăm gặp hoàn toàn miễn phí (0 VNĐ).",
