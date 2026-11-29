@@ -44,8 +44,16 @@ class LightweightLegalEmbeddingFunction(EmbeddingFunction):
     def __init__(self, dim: int = 384) -> None:
         self.dim = dim
 
-    def name(self) -> str:
+    @staticmethod
+    def name() -> str:
         return "lightweight_legal_384"
+
+    def get_config(self) -> Dict[str, Any]:
+        return {"dim": self.dim}
+
+    @staticmethod
+    def build_from_config(config: Dict[str, Any]) -> "LightweightLegalEmbeddingFunction":
+        return LightweightLegalEmbeddingFunction(dim=config.get("dim", 384))
 
     def embed_query(self, input: List[str]) -> List[List[float]]:
         return self(input)
@@ -81,8 +89,16 @@ def _get_embedding_function() -> Tuple[Any, str]:
                 def __init__(self) -> None:
                     pass
 
-                def name(self) -> str:
+                @staticmethod
+                def name() -> str:
                     return "sentence_transformer"
+
+                def get_config(self) -> Dict[str, Any]:
+                    return {}
+
+                @staticmethod
+                def build_from_config(config: Dict[str, Any]) -> "_STEmbFn":
+                    return _STEmbFn()
 
                 def embed_query(self, input: List[str]) -> List[List[float]]:
                     return self(input)
